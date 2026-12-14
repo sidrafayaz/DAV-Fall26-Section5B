@@ -1,0 +1,4 @@
+station,total_readings,valid_readings,missing_pm25,average_pm25,days_above_75
+Industrial Zone,92,86,6,95.282558,74
+City Center,92,90,2,76.672222,51
+Green Park,92,88,4,48.951136,8

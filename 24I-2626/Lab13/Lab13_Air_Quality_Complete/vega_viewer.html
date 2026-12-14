@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air quality lab Vega-Lite viewer</title>
+<style>body{font:16px system-ui;margin:32px;max-width:1100px;color:#18212b}select{font:inherit;padding:8px}#status{margin:16px 0}#chart{overflow:auto}a{color:#0067a5}</style>
+<h1>City Air Quality Monitoring</h1>
+<p>Select a task. Data loads from the CSV included in this folder.</p>
+<label>Chart <select id="task">
+<option value="all_tasks.vl.json">All five tasks</option>
+<option value="task1_data_check.vl.json">Task 1 Data quality</option>
+<option value="task2_station_averages.vl.json">Task 2 Station averages</option>
+<option value="task3_daily_trend.vl.json">Task 3 Daily trend</option>
+<option value="task4_monthly_averages.vl.json">Task 4 Monthly averages</option>
+<option value="task5_wind_scatter.vl.json">Task 5 Wind and PM2.5</option>
+</select></label>
+<p id="status" role="status">Loading Vega libraries. An internet connection is required.</p><div id="chart"></div>
+<script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@6.5.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+<script>
+let currentView;
+let requestNumber = 0;
+async function showChart() {
+  const request = ++requestNumber;
+  const status = document.getElementById('status');
+  status.textContent = 'Loading chart...';
+  try {
+    if (location.protocol === 'file:') throw new Error('Serve this folder over HTTP. See README.txt.');
+    if (!window.vegaEmbed) throw new Error('Vega libraries did not load. Check your internet connection.');
+    const response = await fetch('vega_lite/' + document.getElementById('task').value);
+    if (!response.ok) throw new Error('Could not load the chart specification: ' + response.status);
+    const spec = await response.json();
+    if (request !== requestNumber) return;
+    if (currentView) currentView.finalize();
+    const result = await vegaEmbed('#chart', spec, {renderer: 'svg', actions: true});
+    if (request !== requestNumber) {result.view.finalize(); return;}
+    currentView = result.view;
+    status.textContent = 'Hover for details. Use the chart menu to export.';
+  } catch(error) {status.textContent = error.message;}
+}
+document.getElementById('task').addEventListener('change', showChart);
+showChart();
+</script></html>

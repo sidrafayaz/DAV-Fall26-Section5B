@@ -1,0 +1,124 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Task 3  Daily PM2.5 with lab alert limit of 75",
+  "data": {
+    "url": "air_quality.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "date": "date",
+        "pm25": "number",
+        "temperature_c": "number",
+        "wind_speed_kmh": "number"
+      }
+    }
+  },
+  "width": 650,
+  "height": 330,
+  "config": {
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    },
+    "legend": {
+      "orient": "bottom"
+    }
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.pm25)"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "point": {
+          "size": 15
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": "Date",
+          "scale": {
+            "type": "utc"
+          }
+        },
+        "y": {
+          "field": "pm25",
+          "type": "quantitative",
+          "title": "PM2.5",
+          "scale": {
+            "zero": true
+          }
+        },
+        "color": {
+          "field": "station",
+          "type": "nominal",
+          "title": "Station",
+          "scale": {
+            "domain": [
+              "Industrial Zone",
+              "City Center",
+              "Green Park"
+            ],
+            "range": [
+              "#d55e00",
+              "#0072b2",
+              "#009e73"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "date",
+            "type": "temporal",
+            "format": "%Y-%m-%d"
+          },
+          {
+            "field": "station",
+            "type": "nominal"
+          },
+          {
+            "field": "pm25",
+            "type": "quantitative",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "alert": 75
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#b22222",
+        "strokeDash": [
+          7,
+          4
+        ],
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "alert",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "alert",
+            "type": "quantitative",
+            "title": "Lab alert limit"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Task 1  Data quality check",
+  "data": {
+    "url": "air_quality.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "date": "date",
+        "pm25": "number",
+        "temperature_c": "number",
+        "wind_speed_kmh": "number"
+      }
+    }
+  },
+  "width": 650,
+  "height": 80,
+  "config": {
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    },
+    "legend": {
+      "orient": "bottom"
+    }
+  },
+  "transform": [
+    {
+      "calculate": "isValid(datum.pm25) ? 0 : 1",
+      "as": "is_missing"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "count",
+          "as": "total_rows"
+        },
+        {
+          "op": "sum",
+          "field": "is_missing",
+          "as": "missing_pm25"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.total_rows - datum.missing_pm25",
+      "as": "valid_pm25"
+    },
+    {
+      "calculate": "'Rows: ' + datum.total_rows + '     Missing PM2.5: ' + datum.missing_pm25 + '     Valid: ' + datum.valid_pm25",
+      "as": "summary"
+    }
+  ],
+  "mark": {
+    "type": "text",
+    "fontSize": 19
+  },
+  "encoding": {
+    "text": {
+      "field": "summary",
+      "type": "nominal"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Task 5  Wind speed and PM2.5",
+  "data": {
+    "url": "air_quality.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "date": "date",
+        "pm25": "number",
+        "temperature_c": "number",
+        "wind_speed_kmh": "number"
+      }
+    }
+  },
+  "width": 650,
+  "height": 330,
+  "config": {
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    },
+    "legend": {
+      "orient": "bottom"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum.pm25)"
+    }
+  ],
+  "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 55,
+    "opacity": 0.7
+  },
+  "encoding": {
+    "x": {
+      "field": "wind_speed_kmh",
+      "type": "quantitative",
+      "title": "Wind speed (km/h)",
+      "scale": {
+        "zero": true
+      }
+    },
+    "y": {
+      "field": "pm25",
+      "type": "quantitative",
+      "title": "PM2.5",
+      "scale": {
+        "zero": true
+      }
+    },
+    "color": {
+      "field": "station",
+      "type": "nominal",
+      "title": "Station",
+      "scale": {
+        "domain": [
+          "Industrial Zone",
+          "City Center",
+          "Green Park"
+        ],
+        "range": [
+          "#d55e00",
+          "#0072b2",
+          "#009e73"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "date",
+        "type": "temporal",
+        "format": "%Y-%m-%d"
+      },
+      {
+        "field": "station",
+        "type": "nominal"
+      },
+      {
+        "field": "wind_speed_kmh",
+        "type": "quantitative",
+        "title": "Wind speed (km/h)"
+      },
+      {
+        "field": "pm25",
+        "type": "quantitative"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Task 2  Average PM2.5 by station",
+  "data": {
+    "url": "air_quality.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "date": "date",
+        "pm25": "number",
+        "temperature_c": "number",
+        "wind_speed_kmh": "number"
+      }
+    }
+  },
+  "width": 650,
+  "height": 330,
+  "config": {
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 13
+    },
+    "legend": {
+      "orient": "bottom"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum.pm25)"
+    }
+  ],
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "station",
+      "type": "nominal",
+      "sort": "-y",
+      "title": "Station",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "pm25",
+      "aggregate": "mean",
+      "type": "quantitative",
+      "title": "Average PM2.5"
+    },
+    "color": {
+      "field": "station",
+      "type": "nominal",
+      "title": "Station",
+      "scale": {
+        "domain": [
+          "Industrial Zone",
+          "City Center",
+          "Green Park"
+        ],
+        "range": [
+          "#d55e00",
+          "#0072b2",
+          "#009e73"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "station",
+        "type": "nominal"
+      },
+      {
+        "field": "pm25",
+        "aggregate": "mean",
+        "type": "quantitative",
+        "title": "Average PM2.5",
+        "format": ".2f"
+      }
+    ]
+  }
+}

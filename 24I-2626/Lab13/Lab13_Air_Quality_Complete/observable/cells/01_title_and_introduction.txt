@@ -1,0 +1,5 @@
+# City Air Quality Monitoring
+
+Lab 13 — Tasks 6 and 7
+
+Choose a station and change the alert limit to explore daily PM2.5. Missing readings are listed separately and excluded from exceedance counts. The dataset is fictional practice data for August–October 2026.

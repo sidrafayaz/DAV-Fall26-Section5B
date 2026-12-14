@@ -1,0 +1,42 @@
+VERIFICATION OF THE LAB PACKAGE
+
+PASSED
+- The supplied CSV is copied byte-for-byte without changes.
+- Source data has 276 rows, 12 missing PM2.5 values, and 264 valid readings.
+- No duplicate station/date combinations exist.
+- All seven JSON specification files parse successfully.
+- All six CSV-linked specifications resolve their declared data file from
+  the root viewer page. The seventh is the embedded online-editor version.
+- Station averages, monthly averages, missing records, and records above 75
+  were calculated directly from the CSV using Python.
+- The actual notebook JavaScript was executed with chart and UI stubs across
+  363 scenarios: three stations times every integer alert limit from 30-150.
+- Above-limit counts/tables match an independent filter; date handling,
+  station filtering, missing counts, and chart inputs/alert values agree.
+- At 75: Industrial Zone 74 days, City Center 51, Green Park 8.
+- Missing by station: Industrial Zone 6, City Center 2, Green Park 4.
+
+REMAINING PLATFORM CHECKS
+The online Vega Editor could not be reached from this session. The local
+runtime does not include a Vega-Lite compiler, and dependency downloads
+failed due to DNS connectivity. Charts have not been visually rendered or
+validated against the Vega-Lite compiler here. JSON parsing alone is not
+compiler validation.
+OBSERVABLE LIVE VALIDATION COMPLETED
+The private notebook was populated and run in Chrome:
+https://observablehq.com/d/16cc699daa065fb1
+The CSV attachment, title, data overview, dropdown, slider, Vega-Lite line
+chart and alert rule, count, above-limit table, missing table, and Markdown
+recommendation were confirmed in the browser accessibility tree.
+The chart and tables were also visually inspected on screen.
+At 75, verified Industrial Zone=74 days/6 missing; City Center=51/2;
+Green Park=8/4. For Green Park, verified 150 gives 0 above-limit days and
+the empty-results message; 30 gives 69 days. Limit restored to 75.
+Reloaded the online notebook and confirmed the attachment and cells persisted,
+with defaults restored to Industrial Zone, 75, 74 days, and 6 missing.
+These live tests supplement the 363 automated calculation checks.
+This does not validate all seven separate Part A JSON files in the browser.
+
+SUBMISSION STATE
+Local files, native notebook source, and the completed private notebook link are saved.
+Nothing has been pushed to GitHub or submitted to Google Classroom.

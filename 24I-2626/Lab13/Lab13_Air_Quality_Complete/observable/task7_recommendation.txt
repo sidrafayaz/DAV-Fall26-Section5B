@@ -1,0 +1,5 @@
+Industrial Zone should receive action first, including investigation of local emission sources.
+It has the highest average PM2.5 at 95.28 and 74 observed days above the lab alert limit of 75.
+Its monthly average increased from 78.18 in August to 112.86 in October.
+Higher wind speeds are associated with lower PM2.5, but this does not establish causation.
+The fictional dataset covers only three months and three stations and contains 12 missing PM2.5 readings.

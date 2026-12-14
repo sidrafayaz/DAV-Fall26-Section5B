@@ -1,0 +1,58 @@
+CITY AIR QUALITY MONITORING LAB ANSWERS
+
+Dataset: air_quality.csv supplied for this lab. Fictional practice data.
+Period: 1 August to 31 October 2026. Three stations, 92 dates per station.
+PM2.5 values are used as supplied; the CSV does not specify concentration units.
+The value 75 is the lab's chosen alert limit, not an asserted legal threshold.
+
+TASK 1 DATA QUALITY
+There are 276 rows, 12 missing PM2.5 readings, and 264 valid PM2.5 readings.
+Industrial Zone has 6 missing, City Center 2, and Green Park 4.
+There are no duplicate station/date combinations. Missing values are excluded
+from means, scatter points, and above-limit counts; they are not replaced by 0.
+
+TASK 2 STATION COMPARISON
+Industrial Zone: mean PM2.5 95.28 across 86 valid readings.
+City Center: mean PM2.5 76.67 across 90 valid readings.
+Green Park: mean PM2.5 48.95 across 88 valid readings.
+Industrial Zone is the worst station by average PM2.5. The chart sorts bars
+from the highest mean to the lowest mean.
+
+TASK 3 DAILY TREND
+Daily values fluctuate, while monthly averages rise across the study period.
+Industrial Zone has 74 observed days with PM2.5 strictly greater than 75.
+City Center has 51, and Green Park has 8. These are station-specific day counts;
+summing them would count station-days, not distinct city-wide calendar days.
+The chart shows all three stations, date/station/value tooltips, and a dashed
+horizontal rule at 75. Connecting lines do not fill in missing readings.
+
+TASK 4 MONTHLY COMPARISON
+Station             August   September   October
+Industrial Zone      78.18       96.03     112.86
+City Center          57.80       77.46      94.75
+Green Park           30.38       48.98      67.50
+All stations' monthly averages increase from August to October. Industrial
+Zone has the highest average every month. Averages use available readings,
+so their monthly sample sizes differ where readings are missing.
+
+TASK 5 WIND RELATIONSHIP
+The scatter plot shows that stronger wind tends to accompany lower PM2.5.
+The relationship is negative within each station. Association does not prove
+causation: seasonal changes, emissions, and other weather variables could
+affect the pattern. This fictional observational dataset cannot isolate a
+causal effect of wind.
+
+TASK 6 INTERACTIVE DASHBOARD
+The notebook code provides a station dropdown, an alert slider (30-150,
+initially 75), and a line chart whose station and alert rule update with them.
+It calculates distinct observed dates strictly above the selected limit,
+lists their readings, and lists missing readings for the selected station.
+The count excludes missing PM2.5. The missing table changes with station,
+and does not change merely because the alert limit changes.
+
+TASK 7 RECOMMENDATION
+Industrial Zone should receive action first, including investigation of local emission sources.
+It has the highest average PM2.5 at 95.28 and 74 observed days above the lab alert limit of 75.
+Its monthly average increased from 78.18 in August to 112.86 in October.
+Higher wind speeds are associated with lower PM2.5, but this does not establish causation.
+The fictional dataset covers only three months and three stations and contains 12 missing PM2.5 readings.

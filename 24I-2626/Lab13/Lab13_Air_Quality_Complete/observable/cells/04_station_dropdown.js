@@ -1,0 +1,4 @@
+const station = view(Inputs.select(
+  ["Industrial Zone", "City Center", "Green Park"],
+  {label: "Station", value: "Industrial Zone"}
+));
