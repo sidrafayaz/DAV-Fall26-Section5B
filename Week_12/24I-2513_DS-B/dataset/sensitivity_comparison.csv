@@ -1,0 +1,5 @@
+cohort,n,DiD_minutes
+Primary,4169,-6.300119910132963
+Without IQR flags,3986,-5.740779034539415
+Include suspected 999,4184,-1.2420828843427358
+Retain invalid ages for wait analysis,4175,-6.245180182956183
