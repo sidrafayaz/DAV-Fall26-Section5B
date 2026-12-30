@@ -1,0 +1,74 @@
+[
+  {
+    "task": 1,
+    "title": "Can we trust this data?",
+    "original_prompt": "Report the number of rows, the number of duplicate visit_ids, and the number of missing values in each column. Do not change the data.",
+    "original_ai_output": "There are 4,225 rows, 25 repeated visit_ids beyond the first occurrence, and 517 missing satisfaction scores. All other columns have zero missing values. The file is mostly complete, but this alone does not establish reliability.",
+    "verification_and_answers": "Completeness is not reliability. All 25 repeated rows are exact duplicates. There are 356 slash-format dates, all dates parse under ISO or day/month/year rules, and no parsed dates fall outside 2025. Department normalization changes 72 raw rows (70 after deduplication). After deduplication, flags identify 6 impossible ages, 10 negative waits and 15 repeated 999-minute waits. The latter are suspected sentinels requiring source confirmation. The prompt omitted range, format, label, consistency and missingness-pattern checks. Removing duplicates and the union of invalid/suspect records leaves 4,169 rows; the original is preserved.",
+    "corrected_prompt": "Audit the supplied 10-column schema without mutating the source: report shape, missingness, exact and conflicting duplicate visit_ids, ISO versus day/month/year dates, 2025 coverage, department variants, numeric ranges, triage levels and system/site/date consistency. Show offending rows and overlapping counts. Distinguish impossible values from suspected 999 codes; state all assumptions and preserve an exclusion audit.",
+    "corrected_ai_output": "All checks are executed above. The primary cohort has 4,169 rows. No satisfaction values are imputed and no IQR outliers are removed. Ambiguous slash dates and the 999 code require source confirmation; sensitivity checks follow."
+  },
+  {
+    "task": 2,
+    "title": "Did the new triage system work?",
+    "original_prompt": "Use only valid rows. Compare mean wait_minutes at Site A before and after 1 July 2025. Show a monthly line chart with axis labels, and state n for each period.",
+    "original_ai_output": "Site A mean waits changed from 54.98 minutes (n=1169) to 40.86 (n=1175), a -14.12-minute change. Waits were lower after the switch; this is an association.",
+    "verification_and_answers": "Site B, which kept the old system, also fell by 7.82 minutes. Its before/after means are 54.09 and 46.28, with n=920 and 905. The full-year monthly table/chart shows lower second-half waits at both sites, consistent with common time effects and changing case mix. One year cannot establish recurring seasonality. The difference of changes is -6.30 minutes: A fell that much more than B. It does not prove the triage system caused the extra decline.",
+    "corrected_prompt": "Define and audit valid rows, compare both Site A and unchanged Site B across 1 July 2025, show all 12 monthly means and counts, compute both changes and DiD, inspect pre-trends, and state parallel-trends and case-mix limitations. Use association language.",
+    "corrected_ai_output": "Unadjusted DiD = -6.30 minutes. Task 8 provides bootstrap uncertainty, pre-trend diagnostics and case-mix adjustment before drawing a board conclusion."
+  },
+  {
+    "task": 3,
+    "title": "Which departments improved?",
+    "original_prompt": "Standardise the department labels first and tell me how many rows changed. Then show mean wait_minutes by department before vs after 1 July 2025, for both sites combined, as a grouped bar chart.",
+    "original_ai_output": "Department normalization changes 72 raw labels. All five departments have lower after-period mean waits, with reductions between 4.92 and 10.65 minutes. The grouped chart is saved in figures/.",
+    "verification_and_answers": "The overall reduction of 11.37 minutes exceeds each department reduction. This is possible because weights changed; it is a composition effect related to Simpson's paradox, not a reversal of department directions. Radiology has the shortest means and the largest share increase, from 16.23% to 26.35%. More low-wait Radiology visits pull down the total mean. With pre-July department shares fixed, the after mean is 46.52 and the change is -8.07 minutes. The remaining -3.30 minutes (29.0% of the total decline) is the department-mix component under this reference-weight decomposition. Triage composition can still change within departments.",
+    "corrected_prompt": "Normalize labels with a change count, show department means and sample sizes for both periods, report department shares and percentage-point changes, then standardize both period means to the pre-July department mix. Decompose the overall change into within-department and mix components; do not infer causation.",
+    "corrected_ai_output": "Observed change = -11.37; fixed-mix change = -8.07; mix component = -3.30 minutes. Department mix explains part, not all, of the observed drop."
+  },
+  {
+    "task": 4,
+    "title": "Does waiting reduce satisfaction?",
+    "original_prompt": "Do not fill in missing values. Report mean satisfaction for visits with wait_minutes of 90 or less and for visits over 90, with n for each group. Also report the correlation between wait_minutes and satisfaction.",
+    "original_ai_output": "Among respondents, 90 minutes or less: mean 3.649, n=3375; Over 90 minutes: mean 2.279, n=283. Pairwise Pearson correlation = -0.557. No missing scores were filled.",
+    "verification_and_answers": "Not imputing is necessary but does not solve nonresponse bias. Missing satisfaction is 7.89% for waits <=90 and 43.96% for waits >90. Long-wait patients are more likely to lack scores. The manual's raw observed mean 3.54 (here 3.543 after cleaning) may be too high if nonresponding long-wait patients are less satisfied, but their actual scores are unknown; it cannot be signed with certainty. Across all valid visits, extreme 1–5 nonresponse bounds are [3.231, 3.722]. Correlation among complete pairs cannot establish that waiting causes lower satisfaction.",
+    "corrected_prompt": "Keep missing scores missing. For <=90 and >90-minute waits, report all visits, observed-score n, missing counts/percentages and observed means. Report complete-pair Pearson correlation and n, explain selection bias, and calculate 1–5 nonresponse bounds without asserting a causal effect.",
+    "corrected_ai_output": "Complete pairs: 3658; correlation -0.557. Missingness differs by wait group, so respondent means are not representative by default. Population mean bounds within this sample are [3.231, 3.722]."
+  },
+  {
+    "task": 5,
+    "title": "The board headline",
+    "original_prompt": "Make a line chart of monthly mean wait_minutes for Site A and Site B, with a vertical marker at 1 July 2025 and the y-axis starting at 0. Label axes with units. Write a two-sentence headline using association language, not causal language.",
+    "original_ai_output": "The monthly means chart includes both sites, the July marker, units and a zero baseline. Headline: Mean waits were lower after July at both sites. Site A had a larger observed decline, but this comparison alone does not establish a triage-system effect.",
+    "verification_and_answers": "The prompt specifies useful comparison, labeling, scale and cautious language, but omits distribution, sample sizes and uncertainty. Across 4,169 valid visits, mean=48.92, median=39.00, p90=98.00 and maximum=351.00 minutes. The median better describes a typical patient in this right-skewed distribution. P90 describes the upper-tail threshold (roughly 10% wait longer), while maximum describes the worst observed wait. A mean-only chart hides tail burden and uneven patient experiences. Monthly counts are in Task 2 and uncertainty is in Task 8.",
+    "corrected_prompt": "Create one three-panel board figure of monthly mean, median and p90 waits for both sites, each with a zero baseline, units and 1 July marker. Provide monthly n in a companion table and overall distribution summaries. Write exactly two non-causal headline sentences and flag case-mix and uncertainty limitations.",
+    "corrected_ai_output": "Mean waits were lower after July at both sites, with an unadjusted additional decline of 6.30 minutes at Site A. Across valid visits, the median was 39 minutes and the 90th percentile was 98 minutes; case-mix differences prevent attributing the extra decline to the new system alone."
+  },
+  {
+    "task": 6,
+    "title": "Do older patients wait longer?",
+    "original_prompt": "Use valid rows only. Report the correlation between age and wait_minutes. Report mean wait_minutes and n for age groups 0–17, 18–39, 40–64 and 65+, and show a bar chart with the y-axis starting at 0.",
+    "original_ai_output": "Pearson age/wait correlation is 0.0051. 0–17: mean 48.80, n=573; 18–39: mean 47.91, n=1340; 40–64: mean 49.38, n=1623; 65+: mean 49.97, n=633.",
+    "verification_and_answers": "A correlation near 0.005 indicates almost no marginal linear relationship. Age-group medians range from 38.0 to 40.0 minutes, so typical waits are similar too. Triage-level mean waits range from 8.94 to 72.73 minutes; urgent levels wait much less. Mean ages by triage range from 41.64 to 43.18 years. Triage can confound age comparisons if age mix differs, but the displayed strata and age-by-triage shares do not support a strong hidden age pattern. Department and urgency are strongly associated with waits, not established causal drivers. The nurse's expectation is not supported by a meaningful overall age trend in this sample.",
+    "corrected_prompt": "Report age/wait Pearson correlation, age-group counts, means and medians, and a zero-based bar chart. Examine wait and age summaries by triage, age-group triage shares and within-triage correlations. Distinguish marginal from conditional association; do not confirm the proposed relationship without evidence.",
+    "corrected_ai_output": "Age/wait correlation is 0.0051; the age-group median spread is 2.0 minutes. Triage is much more strongly associated with mean waits. No strong age relationship is demonstrated, and a near-zero coefficient is not proof of no nonlinear effect."
+  },
+  {
+    "task": 7,
+    "title": "Should we remove the outliers?",
+    "original_prompt": "Use valid rows only. Identify outliers in wait_minutes using the IQR method. Report how many there are and the mean wait with and without them.",
+    "original_ai_output": "Q1=22.0, Q3=64.0; fences=[-41.0, 127.0] minutes. There are 183 flagged visits. Mean with all valid waits=48.92; without flags=43.65 minutes.",
+    "verification_and_answers": "The 183 flagged visits occur most often in Emergency and triage level 4; the tables report all departments/levels with denominators. They cluster in longer-wait services and lower urgency, consistent with a real service tail, though individual records still require validation. Negative waits are impossible; repeated 999 codes are suspicious but unconfirmed. The distribution is right-skewed (sample skewness 1.93), so a symmetric IQR fence naturally flags the legitimate upper tail. Maximum primary-cohort wait=351 minutes; 38 visits exceed 180 minutes. Unadjusted DiD changes from -6.30 to -5.74 after trimming: direction remains an additional reduction at A, but magnitude changes and neither establishes causation. Including suspected 999 values gives -1.24; retaining invalid-age records for wait analysis gives -6.25 minutes.",
+    "corrected_prompt": "Identify IQR flags without deleting them. Report fences, counts and rates by department/triage, skewness, maximum and waits >180. Separate impossible values from plausible tails. Compare all-valid and trimmed means and DiD, plus sensitivity to suspected 999 codes and invalid ages; retain plausible extremes in the primary result.",
+    "corrected_ai_output": "Keep all 4,169 primary-valid visits, including 183 IQR flags. Trimming changes the estimand to a selected shorter-wait cohort; it is a sensitivity analysis, not a quality improvement."
+  },
+  {
+    "task": 8,
+    "title": "Is the improvement statistically real?",
+    "original_prompt": "Use valid rows only. Test whether Site A's mean wait_minutes after 1 July 2025 is significantly lower than before. Report the p-value, a 95% confidence interval, and a plain-language conclusion.",
+    "original_ai_output": "Site A change=-14.12 minutes; one-sided Welch p=7.71e-21; two-sided 95% CI [-17.07, -11.17]. The before/after decline is statistically detectable, but this test does not isolate the intervention.",
+    "verification_and_answers": "Site B also has a decline: one-sided p=7.05e-06, 95% change CI [-11.34, -4.30]. Thus a significant before/after result can occur without a new system. Large samples can detect small effects; p-values measure incompatibility with a null under assumptions, not effect size or causation. The comparative unadjusted DiD is -6.30 minutes, with 10,000-replicate bootstrap CI [-10.96, -1.87]. Urgent shares (levels 1–2) are A 18.73% before and 21.70% after; B 20.76% and 15.80%. Since urgent visits wait less, a relative rise in urgency at A can mimic an intervention benefit. Adjusted DiD is -4.07, HC3 CI [-7.60, -0.54], p=0.0237. The adjusted result is far smaller than the unadjusted estimate. Six pre-month gaps and a linear slope check are shown; neither a non-significant pre-test nor adjustment proves parallel trends. Visit-level bootstrap independence may understate uncertainty if visits share date/site shocks.",
+    "corrected_prompt": "Define the valid cohort and estimand. Run Welch before/after tests for both sites with one-sided p-values and two-sided 95% change intervals; compute DiD and a seeded, stratified 10,000-replicate bootstrap interval. Report urgent shares, fit DiD adjusted for categorical department/triage with HC3 and date-cluster uncertainty, inspect pre-trends, and explain independence, parallel-trends, mediator and practical-significance limitations. Give a cautious board sentence.",
+    "corrected_ai_output": "After accounting for department and triage level, Site A's relative before/after change was -4.07 minutes (95% HC3 interval -7.60 to -0.54); these observational data do not establish that the new system reduced waiting times."
+  }
+]
