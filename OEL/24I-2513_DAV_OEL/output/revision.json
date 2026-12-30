@@ -1,0 +1,2523 @@
+{
+  "coverage": {
+    "before_valid_energy_months": 466,
+    "after_valid_energy_months": 466,
+    "common_valid_energy_months": 466,
+    "total_feeder_months": 480,
+    "before_common_loss_pct": 18.520778227605547,
+    "after_common_loss_pct": 17.730701583646834,
+    "interpretation": "Both loss ratios use coherent paired supplied/billed months. The common-support comparison holds the set of feeder-months fixed; unknown and inconsistent readings are not imputed."
+  },
+  "changes_due_to_correction_at_fixed_budget": {
+    "entered": [],
+    "left": [],
+    "option_changes": [],
+    "interpretation": "Compare 70m uncorrected with 70m corrected under the same all-region rule. No feeder or action change here means the observed roster revision is attributable to the smaller budget under this model, while metering evidence still changes loss metrics and priorities."
+  },
+  "memo": {
+    "budget_before_m": 100,
+    "budget_after_m": 70,
+    "correction": "Rural supplied kWh Sept\u2013Dec 2025 divided by 1.14; billed energy, payments, peak load and outages unchanged",
+    "corrected_rows": 40,
+    "formula": "actual = recorded / 1.14",
+    "all_regions_required": true
+  },
+  "before": {
+    "company": {
+      "feeders": 40,
+      "consumers": 64768,
+      "supplied_kwh": 133848760.0,
+      "billed_kwh": 109058928.0,
+      "unbilled_kwh": 24789832.0,
+      "loss_pct": 18.520778227605547,
+      "amount_billed_rs": 4573092464.0,
+      "amount_paid_rs": 3956635060.0,
+      "unpaid_rs": 556288211.0,
+      "collection_pct": 87.67343964000668,
+      "outage_hours": 2725.5,
+      "overload_outage_hours": 759.9000000000001,
+      "consumer_weighted_outage_hours": 69.13098495141632,
+      "unknown_outage_count": 45,
+      "overlap_hours_removed": 17.18333333333294,
+      "budget_m": 100
+    },
+    "regions": [
+      {
+        "name": "Central",
+        "consumers": 20629,
+        "feeders": 10,
+        "supplied_kwh": 36184002.0,
+        "billed_kwh": 30111157.0,
+        "unbilled_kwh": 6072845.0,
+        "loss_pct": 16.7832319929675,
+        "mean_feeder_loss_pct": 18.241670241777463,
+        "min_feeder_loss_pct": 12.40901530324254,
+        "max_feeder_loss_pct": 35.23222870400321,
+        "collection_pct": 86.5449285664541,
+        "outage_hours": 591.25,
+        "consumer_weighted_outage_hours": 57.25358152762293,
+        "amount_billed_rs": 1348532548.0,
+        "amount_paid_rs": 1152855586.0,
+        "unpaid_rs": 179233544.0
+      },
+      {
+        "name": "Industrial",
+        "consumers": 5701,
+        "feeders": 10,
+        "supplied_kwh": 37607355.0,
+        "billed_kwh": 33625791.0,
+        "unbilled_kwh": 3981564.0,
+        "loss_pct": 10.587194978216361,
+        "mean_feeder_loss_pct": 10.240613599097763,
+        "min_feeder_loss_pct": 4.883336935269557,
+        "max_feeder_loss_pct": 15.141861235702345,
+        "collection_pct": 92.46217321507083,
+        "outage_hours": 576.8833333333333,
+        "consumer_weighted_outage_hours": 58.33633573057359,
+        "amount_billed_rs": 1594526292.0,
+        "amount_paid_rs": 1469089951.0,
+        "unpaid_rs": 119765145.0
+      },
+      {
+        "name": "Rural",
+        "consumers": 19045,
+        "feeders": 10,
+        "supplied_kwh": 30137310.0,
+        "billed_kwh": 21745505.0,
+        "unbilled_kwh": 8391805.0,
+        "loss_pct": 27.845235689582115,
+        "mean_feeder_loss_pct": 27.22058446603171,
+        "min_feeder_loss_pct": 12.949570531871139,
+        "max_feeder_loss_pct": 34.04876052998752,
+        "collection_pct": 81.9717905242632,
+        "outage_hours": 942.8166666666666,
+        "consumer_weighted_outage_hours": 93.75711122779381,
+        "amount_billed_rs": 686957199.0,
+        "amount_paid_rs": 536404715.0,
+        "unpaid_rs": 117972494.0
+      },
+      {
+        "name": "Suburban",
+        "consumers": 19393,
+        "feeders": 10,
+        "supplied_kwh": 29920093.0,
+        "billed_kwh": 23576475.0,
+        "unbilled_kwh": 6343618.0,
+        "loss_pct": 21.201865916660086,
+        "mean_feeder_loss_pct": 20.906165131098263,
+        "min_feeder_loss_pct": 8.779854826919918,
+        "max_feeder_loss_pct": 32.25313787280725,
+        "collection_pct": 85.14113105896264,
+        "outage_hours": 614.55,
+        "consumer_weighted_outage_hours": 60.75449217071452,
+        "amount_billed_rs": 943076425.0,
+        "amount_paid_rs": 798284808.0,
+        "unpaid_rs": 139317028.0
+      }
+    ],
+    "plan": {
+      "name": "Balanced recovery",
+      "strategy": "balanced",
+      "cost_m": 100,
+      "unspent_m": 0,
+      "selections": [
+        {
+          "feeder_id": "F02",
+          "feeder_name": "Library Feeder",
+          "region": "Central",
+          "options": [
+            "smart"
+          ],
+          "cost_m": 8,
+          "reason": "Rs 32.13m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 11244942.799999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 11244942.799999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 15260993.799999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 15260993.799999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 19277044.8,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 19277044.8,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F03",
+          "feeder_name": "Museum Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 26.94m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2693981.2,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2693981.2,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4714467.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4714467.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 6734953.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 6734953.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F05",
+          "feeder_name": "City Park Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 21.66m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2165644.2,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2165644.2,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 3789877.3499999996,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3789877.3499999996,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5414110.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5414110.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F08",
+          "feeder_name": "Fountain Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 23.68m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2368169.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2368169.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4144295.925,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4144295.925,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5920422.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5920422.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F09",
+          "feeder_name": "Stadium Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 22.68m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2267825.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2267825.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 3968693.925,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3968693.925,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5669562.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5669562.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F15",
+          "feeder_name": "Dry Port Feeder",
+          "region": "Industrial",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 23.84m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2383703.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2383703.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4171480.2499999995,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4171480.2499999995,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5959257.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5959257.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F21",
+          "feeder_name": "Hillview Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 14.70m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1469579.6,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1469579.6,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2571764.3,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2571764.3,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 3673949.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3673949.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F22",
+          "feeder_name": "Lakeside Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 16.08m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1608225.7000000002,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1608225.7000000002,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2814394.9749999996,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2814394.9749999996,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 4020564.25,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4020564.25,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F23",
+          "feeder_name": "Greenfield Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 15.19m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1519264.9000000001,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1519264.9000000001,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2658713.5749999997,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2658713.5749999997,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 3798162.25,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3798162.25,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F29",
+          "feeder_name": "Meadow Feeder",
+          "region": "Suburban",
+          "options": [
+            "smart"
+          ],
+          "cost_m": 8,
+          "reason": "Rs 32.17m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 11260029.549999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 11260029.549999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 15281468.674999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 15281468.674999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 19302907.8,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 19302907.8,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F30",
+          "feeder_name": "Pinewood Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 26.50m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2650106.2,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2650106.2,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4637685.85,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4637685.85,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 6625265.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 6625265.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F31",
+          "feeder_name": "Canal Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 10.68m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1067885.4000000001,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1067885.4000000001,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 1868799.45,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1868799.45,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 2669713.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2669713.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F32",
+          "feeder_name": "Windmill Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 10.82m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1081799.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1081799.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 1893148.4249999998,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1893148.4249999998,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 2704497.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2704497.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F34",
+          "feeder_name": "Tubewell Feeder",
+          "region": "Rural",
+          "options": [
+            "transformer"
+          ],
+          "cost_m": 15,
+          "reason": "105% peak loading; 38.6 exclusive overload outage hours",
+          "benefits": {
+            "low": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 17.3775,
+              "customer_outage_hours": 43565.3925
+            },
+            "base": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 22.204583333333332,
+              "customer_outage_hours": 55666.89041666666
+            },
+            "high": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 27.031666666666666,
+              "customer_outage_hours": 67768.38833333334
+            }
+          }
+        },
+        {
+          "feeder_id": "F36",
+          "feeder_name": "Well Side Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 21.33m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2133362.8000000003,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2133362.8000000003,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 3733384.9,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3733384.9,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5333407.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5333407.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F38",
+          "feeder_name": "Barrage Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 12.19m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1218606.6,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1218606.6,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2132561.55,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2132561.55,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 3046516.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3046516.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F39",
+          "feeder_name": "Stonebridge Feeder",
+          "region": "Rural",
+          "options": [
+            "transformer"
+          ],
+          "cost_m": 15,
+          "reason": "105% peak loading; 33.4 exclusive overload outage hours",
+          "benefits": {
+            "low": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 15.0225,
+              "customer_outage_hours": 40365.457500000004
+            },
+            "base": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 19.195416666666667,
+              "customer_outage_hours": 51578.08458333333
+            },
+            "high": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 23.368333333333332,
+              "customer_outage_hours": 62790.71166666666
+            }
+          }
+        },
+        {
+          "feeder_id": "F40",
+          "feeder_name": "Mango Grove Feeder",
+          "region": "Rural",
+          "options": [
+            "transformer"
+          ],
+          "cost_m": 15,
+          "reason": "101% peak loading; 45.3 exclusive overload outage hours",
+          "benefits": {
+            "low": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 20.400000000000006,
+              "customer_outage_hours": 43084.80000000001
+            },
+            "base": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 26.06666666666667,
+              "customer_outage_hours": 55052.80000000001
+            },
+            "high": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 31.733333333333338,
+              "customer_outage_hours": 67020.8
+            }
+          }
+        }
+      ],
+      "benefits": {
+        "low": {
+          "cash_rs": 47133125.25,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 47133125.25,
+          "energy_kwh": 0.0,
+          "outage_hours": 52.80000000000001,
+          "customer_outage_hours": 127015.65000000002,
+          "payback_years": 2.12165010212218,
+          "first_year_capex_recovery_pct": 47.13312525,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        },
+        "base": {
+          "cash_rs": 73641730.05,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 73641730.05,
+          "energy_kwh": 0.0,
+          "outage_hours": 67.46666666666667,
+          "customer_outage_hours": 162297.775,
+          "payback_years": 1.3579257295028746,
+          "first_year_capex_recovery_pct": 73.64173005,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        },
+        "high": {
+          "cash_rs": 100150334.85,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 100150334.85,
+          "energy_kwh": 0.0,
+          "outage_hours": 82.13333333333334,
+          "customer_outage_hours": 197579.9,
+          "payback_years": 0.9984989081641599,
+          "first_year_capex_recovery_pct": 100.15033485,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        }
+      },
+      "region_spend_m": {
+        "Central": 20,
+        "Industrial": 3,
+        "Rural": 57,
+        "Suburban": 20
+      },
+      "fairness": [
+        {
+          "region": "Central",
+          "spend_m": 20,
+          "spend_share_pct": 20.0,
+          "consumer_share_pct": 31.85060523715415,
+          "spend_to_consumer_share": 0.6279315526685734
+        },
+        {
+          "region": "Industrial",
+          "spend_m": 3,
+          "spend_share_pct": 3.0,
+          "consumer_share_pct": 8.802186264822135,
+          "spend_to_consumer_share": 0.3408244167689879
+        },
+        {
+          "region": "Rural",
+          "spend_m": 57,
+          "spend_share_pct": 57.0,
+          "consumer_share_pct": 29.404953063241106,
+          "spend_to_consumer_share": 1.9384489367288
+        },
+        {
+          "region": "Suburban",
+          "spend_m": 20,
+          "spend_share_pct": 20.0,
+          "consumer_share_pct": 29.94225543478261,
+          "spend_to_consumer_share": 0.667952353942144
+        }
+      ],
+      "objective_score": 3.2350552257284355,
+      "constraints": {
+        "budget_m": 100,
+        "all_regions_required": true,
+        "smart_community_exclusive": true
+      },
+      "selection_method": "Exact multiple-choice dynamic programming at Rs1m budget increments; global optimum for this stated additive objective"
+    }
+  },
+  "after": {
+    "company": {
+      "feeders": 40,
+      "consumers": 64768,
+      "supplied_kwh": 132563337.84210527,
+      "billed_kwh": 109058928.0,
+      "unbilled_kwh": 23504409.842105262,
+      "loss_pct": 17.730701583646834,
+      "amount_billed_rs": 4573092464.0,
+      "amount_paid_rs": 3956635060.0,
+      "unpaid_rs": 556288211.0,
+      "collection_pct": 87.67343964000668,
+      "outage_hours": 2725.5,
+      "overload_outage_hours": 759.9000000000001,
+      "consumer_weighted_outage_hours": 69.13098495141632,
+      "unknown_outage_count": 45,
+      "overlap_hours_removed": 17.18333333333294,
+      "budget_m": 70
+    },
+    "regions": [
+      {
+        "name": "Central",
+        "consumers": 20629,
+        "feeders": 10,
+        "supplied_kwh": 36184002.0,
+        "billed_kwh": 30111157.0,
+        "unbilled_kwh": 6072845.0,
+        "loss_pct": 16.7832319929675,
+        "mean_feeder_loss_pct": 18.241670241777463,
+        "min_feeder_loss_pct": 12.40901530324254,
+        "max_feeder_loss_pct": 35.23222870400321,
+        "collection_pct": 86.5449285664541,
+        "outage_hours": 591.25,
+        "consumer_weighted_outage_hours": 57.25358152762293,
+        "amount_billed_rs": 1348532548.0,
+        "amount_paid_rs": 1152855586.0,
+        "unpaid_rs": 179233544.0
+      },
+      {
+        "name": "Industrial",
+        "consumers": 5701,
+        "feeders": 10,
+        "supplied_kwh": 37607355.0,
+        "billed_kwh": 33625791.0,
+        "unbilled_kwh": 3981564.0,
+        "loss_pct": 10.587194978216361,
+        "mean_feeder_loss_pct": 10.240613599097763,
+        "min_feeder_loss_pct": 4.883336935269557,
+        "max_feeder_loss_pct": 15.141861235702345,
+        "collection_pct": 92.46217321507083,
+        "outage_hours": 576.8833333333333,
+        "consumer_weighted_outage_hours": 58.33633573057359,
+        "amount_billed_rs": 1594526292.0,
+        "amount_paid_rs": 1469089951.0,
+        "unpaid_rs": 119765145.0
+      },
+      {
+        "name": "Rural",
+        "consumers": 19045,
+        "feeders": 10,
+        "supplied_kwh": 28851887.842105262,
+        "billed_kwh": 21745505.0,
+        "unbilled_kwh": 7106382.842105264,
+        "loss_pct": 24.630564491986206,
+        "mean_feeder_loss_pct": 23.98303205794067,
+        "min_feeder_loss_pct": 8.90645613634211,
+        "max_feeder_loss_pct": 31.015067926751055,
+        "collection_pct": 81.9717905242632,
+        "outage_hours": 942.8166666666666,
+        "consumer_weighted_outage_hours": 93.75711122779381,
+        "amount_billed_rs": 686957199.0,
+        "amount_paid_rs": 536404715.0,
+        "unpaid_rs": 117972494.0
+      },
+      {
+        "name": "Suburban",
+        "consumers": 19393,
+        "feeders": 10,
+        "supplied_kwh": 29920093.0,
+        "billed_kwh": 23576475.0,
+        "unbilled_kwh": 6343618.0,
+        "loss_pct": 21.201865916660086,
+        "mean_feeder_loss_pct": 20.906165131098263,
+        "min_feeder_loss_pct": 8.779854826919918,
+        "max_feeder_loss_pct": 32.25313787280725,
+        "collection_pct": 85.14113105896264,
+        "outage_hours": 614.55,
+        "consumer_weighted_outage_hours": 60.75449217071452,
+        "amount_billed_rs": 943076425.0,
+        "amount_paid_rs": 798284808.0,
+        "unpaid_rs": 139317028.0
+      }
+    ],
+    "plan": {
+      "name": "Balanced recovery",
+      "strategy": "balanced",
+      "cost_m": 70,
+      "unspent_m": 0,
+      "selections": [
+        {
+          "feeder_id": "F02",
+          "feeder_name": "Library Feeder",
+          "region": "Central",
+          "options": [
+            "smart"
+          ],
+          "cost_m": 8,
+          "reason": "Rs 32.13m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 11244942.799999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 11244942.799999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 15260993.799999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 15260993.799999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 19277044.8,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 19277044.8,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F03",
+          "feeder_name": "Museum Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 26.94m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2693981.2,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2693981.2,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4714467.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4714467.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 6734953.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 6734953.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F08",
+          "feeder_name": "Fountain Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 23.68m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2368169.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2368169.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4144295.925,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4144295.925,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5920422.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5920422.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F09",
+          "feeder_name": "Stadium Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 22.68m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2267825.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2267825.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 3968693.925,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3968693.925,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5669562.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5669562.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F15",
+          "feeder_name": "Dry Port Feeder",
+          "region": "Industrial",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 23.84m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2383703.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2383703.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4171480.2499999995,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4171480.2499999995,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5959257.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5959257.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F22",
+          "feeder_name": "Lakeside Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 16.08m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1608225.7000000002,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1608225.7000000002,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2814394.9749999996,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2814394.9749999996,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 4020564.25,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4020564.25,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F29",
+          "feeder_name": "Meadow Feeder",
+          "region": "Suburban",
+          "options": [
+            "smart"
+          ],
+          "cost_m": 8,
+          "reason": "Rs 32.17m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 11260029.549999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 11260029.549999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 15281468.674999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 15281468.674999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 19302907.8,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 19302907.8,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F30",
+          "feeder_name": "Pinewood Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 26.50m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2650106.2,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2650106.2,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4637685.85,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4637685.85,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 6625265.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 6625265.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F34",
+          "feeder_name": "Tubewell Feeder",
+          "region": "Rural",
+          "options": [
+            "transformer"
+          ],
+          "cost_m": 15,
+          "reason": "105% peak loading; 38.6 exclusive overload outage hours",
+          "benefits": {
+            "low": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 17.3775,
+              "customer_outage_hours": 43565.3925
+            },
+            "base": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 22.204583333333332,
+              "customer_outage_hours": 55666.89041666666
+            },
+            "high": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 27.031666666666666,
+              "customer_outage_hours": 67768.38833333334
+            }
+          }
+        },
+        {
+          "feeder_id": "F36",
+          "feeder_name": "Well Side Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 21.33m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2133362.8000000003,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2133362.8000000003,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 3733384.9,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3733384.9,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5333407.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5333407.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F39",
+          "feeder_name": "Stonebridge Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 15.45m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1544593.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1544593.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2703037.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2703037.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 3861482.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3861482.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F40",
+          "feeder_name": "Mango Grove Feeder",
+          "region": "Rural",
+          "options": [
+            "transformer"
+          ],
+          "cost_m": 15,
+          "reason": "101% peak loading; 45.3 exclusive overload outage hours",
+          "benefits": {
+            "low": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 20.400000000000006,
+              "customer_outage_hours": 43084.80000000001
+            },
+            "base": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 26.06666666666667,
+              "customer_outage_hours": 55052.80000000001
+            },
+            "high": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 31.733333333333338,
+              "customer_outage_hours": 67020.8
+            }
+          }
+        }
+      ],
+      "benefits": {
+        "low": {
+          "cash_rs": 40154938.449999996,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 40154938.449999996,
+          "energy_kwh": 0.0,
+          "outage_hours": 37.7775,
+          "customer_outage_hours": 86650.1925,
+          "payback_years": 1.7432475979800688,
+          "first_year_capex_recovery_pct": 57.36419778571428,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        },
+        "base": {
+          "cash_rs": 61429903.15,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 61429903.15,
+          "energy_kwh": 0.0,
+          "outage_hours": 48.27125,
+          "customer_outage_hours": 110719.69041666668,
+          "payback_years": 1.1395101800677347,
+          "first_year_capex_recovery_pct": 87.7570045,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        },
+        "high": {
+          "cash_rs": 82704867.85,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 82704867.85,
+          "energy_kwh": 0.0,
+          "outage_hours": 58.765,
+          "customer_outage_hours": 134789.18833333335,
+          "payback_years": 0.8463830705461917,
+          "first_year_capex_recovery_pct": 118.1498112142857,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        }
+      },
+      "region_spend_m": {
+        "Central": 17,
+        "Industrial": 3,
+        "Rural": 36,
+        "Suburban": 14
+      },
+      "fairness": [
+        {
+          "region": "Central",
+          "spend_m": 17,
+          "spend_share_pct": 24.285714285714285,
+          "consumer_share_pct": 31.85060523715415,
+          "spend_to_consumer_share": 0.7624883139546962
+        },
+        {
+          "region": "Industrial",
+          "spend_m": 3,
+          "spend_share_pct": 4.285714285714286,
+          "consumer_share_pct": 8.802186264822135,
+          "spend_to_consumer_share": 0.486892023955697
+        },
+        {
+          "region": "Rural",
+          "spend_m": 36,
+          "spend_share_pct": 51.42857142857143,
+          "consumer_share_pct": 29.404953063241106,
+          "spend_to_consumer_share": 1.7489764842665865
+        },
+        {
+          "region": "Suburban",
+          "spend_m": 14,
+          "spend_share_pct": 20.0,
+          "consumer_share_pct": 29.94225543478261,
+          "spend_to_consumer_share": 0.667952353942144
+        }
+      ],
+      "objective_score": 2.405076980856085,
+      "constraints": {
+        "budget_m": 70,
+        "all_regions_required": true,
+        "smart_community_exclusive": true
+      },
+      "selection_method": "Exact multiple-choice dynamic programming at Rs1m budget increments; global optimum for this stated additive objective"
+    }
+  },
+  "entered": [],
+  "left": [
+    {
+      "feeder_id": "F05",
+      "feeder_name": "City Park Feeder",
+      "region": "Central",
+      "options": [
+        "community"
+      ],
+      "reason": "Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help."
+    },
+    {
+      "feeder_id": "F21",
+      "feeder_name": "Hillview Feeder",
+      "region": "Suburban",
+      "options": [
+        "community"
+      ],
+      "reason": "Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help."
+    },
+    {
+      "feeder_id": "F23",
+      "feeder_name": "Greenfield Feeder",
+      "region": "Suburban",
+      "options": [
+        "community"
+      ],
+      "reason": "Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help."
+    },
+    {
+      "feeder_id": "F31",
+      "feeder_name": "Canal Feeder",
+      "region": "Rural",
+      "options": [
+        "community"
+      ],
+      "reason": "Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help."
+    },
+    {
+      "feeder_id": "F32",
+      "feeder_name": "Windmill Feeder",
+      "region": "Rural",
+      "options": [
+        "community"
+      ],
+      "reason": "Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help."
+    },
+    {
+      "feeder_id": "F38",
+      "feeder_name": "Barrage Feeder",
+      "region": "Rural",
+      "options": [
+        "community"
+      ],
+      "reason": "Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help."
+    }
+  ],
+  "retained": [
+    "F02",
+    "F03",
+    "F08",
+    "F09",
+    "F15",
+    "F22",
+    "F29",
+    "F30",
+    "F34",
+    "F36",
+    "F39",
+    "F40"
+  ],
+  "option_changes": [
+    {
+      "feeder_id": "F39",
+      "feeder_name": "Stonebridge Feeder",
+      "region": "Rural",
+      "before_options": [
+        "transformer"
+      ],
+      "after_options": [
+        "community"
+      ],
+      "reason": "Still funded, with a different bundle to fit the smaller budget and revised relative priorities."
+    }
+  ],
+  "disadvantaged": [
+    {
+      "region": "Central",
+      "before_spend_m": 20,
+      "after_spend_m": 17,
+      "spend_change_m": -3,
+      "before_selected_consumers": 12152,
+      "after_selected_consumers": 9684,
+      "explanation": "Lower investment or fewer consumers on selected feeders; deferments need a public timeline and service safeguards."
+    },
+    {
+      "region": "Industrial",
+      "before_spend_m": 3,
+      "after_spend_m": 3,
+      "spend_change_m": 0,
+      "before_selected_consumers": 685,
+      "after_selected_consumers": 685,
+      "explanation": "No reduction in this region under these exposure measures; this does not guarantee equal treatment within the region."
+    },
+    {
+      "region": "Rural",
+      "before_spend_m": 57,
+      "after_spend_m": 36,
+      "spend_change_m": -21,
+      "before_selected_consumers": 15213,
+      "after_selected_consumers": 9125,
+      "explanation": "Lower investment or fewer consumers on selected feeders; deferments need a public timeline and service safeguards."
+    },
+    {
+      "region": "Suburban",
+      "before_spend_m": 20,
+      "after_spend_m": 14,
+      "spend_change_m": -6,
+      "before_selected_consumers": 10914,
+      "after_selected_consumers": 6605,
+      "explanation": "Lower investment or fewer consumers on selected feeders; deferments need a public timeline and service safeguards."
+    }
+  ],
+  "key_figures": [
+    {
+      "metric": "company_loss_pct",
+      "label": "Company observed unbilled energy",
+      "before": 18.520778227605547,
+      "after": 17.730701583646834,
+      "unit": "percent"
+    },
+    {
+      "metric": "rural_loss_pct",
+      "label": "Rural observed unbilled energy",
+      "before": 27.845235689582115,
+      "after": 24.630564491986206,
+      "unit": "percent"
+    },
+    {
+      "metric": "company_supplied_kwh",
+      "label": "Company coherent-month supplied energy",
+      "before": 133848760.0,
+      "after": 132563337.84210527,
+      "unit": "kWh"
+    },
+    {
+      "metric": "budget_m",
+      "label": "Investment budget",
+      "before": 100,
+      "after": 70,
+      "unit": "Rs million"
+    },
+    {
+      "metric": "base_cash_rs",
+      "label": "Modeled base cash equivalent",
+      "before": 73641730.05,
+      "after": 61429903.15,
+      "unit": "Rs"
+    },
+    {
+      "metric": "base_outage_hours",
+      "label": "Modeled base known interruption hours avoided",
+      "before": 67.46666666666667,
+      "after": 48.27125,
+      "unit": "feeder hours"
+    }
+  ],
+  "budget_only_counterfactual": {
+    "plan": {
+      "name": "Balanced recovery",
+      "strategy": "balanced",
+      "cost_m": 70,
+      "unspent_m": 0,
+      "selections": [
+        {
+          "feeder_id": "F02",
+          "feeder_name": "Library Feeder",
+          "region": "Central",
+          "options": [
+            "smart"
+          ],
+          "cost_m": 8,
+          "reason": "Rs 32.13m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 11244942.799999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 11244942.799999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 15260993.799999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 15260993.799999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 19277044.8,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 19277044.8,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F03",
+          "feeder_name": "Museum Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 26.94m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2693981.2,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2693981.2,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4714467.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4714467.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 6734953.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 6734953.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F08",
+          "feeder_name": "Fountain Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 23.68m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2368169.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2368169.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4144295.925,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4144295.925,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5920422.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5920422.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F09",
+          "feeder_name": "Stadium Feeder",
+          "region": "Central",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 22.68m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2267825.1,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2267825.1,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 3968693.925,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3968693.925,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5669562.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5669562.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F15",
+          "feeder_name": "Dry Port Feeder",
+          "region": "Industrial",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 23.84m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2383703.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2383703.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4171480.2499999995,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4171480.2499999995,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5959257.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5959257.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F22",
+          "feeder_name": "Lakeside Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 16.08m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1608225.7000000002,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1608225.7000000002,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2814394.9749999996,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2814394.9749999996,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 4020564.25,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4020564.25,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F29",
+          "feeder_name": "Meadow Feeder",
+          "region": "Suburban",
+          "options": [
+            "smart"
+          ],
+          "cost_m": 8,
+          "reason": "Rs 32.17m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 11260029.549999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 11260029.549999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 15281468.674999999,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 15281468.674999999,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 19302907.8,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 19302907.8,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F30",
+          "feeder_name": "Pinewood Feeder",
+          "region": "Suburban",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 26.50m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2650106.2,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2650106.2,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 4637685.85,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 4637685.85,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 6625265.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 6625265.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F34",
+          "feeder_name": "Tubewell Feeder",
+          "region": "Rural",
+          "options": [
+            "transformer"
+          ],
+          "cost_m": 15,
+          "reason": "105% peak loading; 38.6 exclusive overload outage hours",
+          "benefits": {
+            "low": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 17.3775,
+              "customer_outage_hours": 43565.3925
+            },
+            "base": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 22.204583333333332,
+              "customer_outage_hours": 55666.89041666666
+            },
+            "high": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 27.031666666666666,
+              "customer_outage_hours": 67768.38833333334
+            }
+          }
+        },
+        {
+          "feeder_id": "F36",
+          "feeder_name": "Well Side Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 21.33m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 2133362.8000000003,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2133362.8000000003,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 3733384.9,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3733384.9,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 5333407.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 5333407.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F39",
+          "feeder_name": "Stonebridge Feeder",
+          "region": "Rural",
+          "options": [
+            "community"
+          ],
+          "cost_m": 3,
+          "reason": "Rs 15.45m observed payment gap",
+          "benefits": {
+            "low": {
+              "cash_rs": 1544593.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 1544593.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "base": {
+              "cash_rs": 2703037.75,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 2703037.75,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            },
+            "high": {
+              "cash_rs": 3861482.5,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 3861482.5,
+              "energy_kwh": 0.0,
+              "outage_hours": 0.0,
+              "customer_outage_hours": 0.0
+            }
+          }
+        },
+        {
+          "feeder_id": "F40",
+          "feeder_name": "Mango Grove Feeder",
+          "region": "Rural",
+          "options": [
+            "transformer"
+          ],
+          "cost_m": 15,
+          "reason": "101% peak loading; 45.3 exclusive overload outage hours",
+          "benefits": {
+            "low": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 20.400000000000006,
+              "customer_outage_hours": 43084.80000000001
+            },
+            "base": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 26.06666666666667,
+              "customer_outage_hours": 55052.80000000001
+            },
+            "high": {
+              "cash_rs": 0.0,
+              "cabling_cash_rs": 0.0,
+              "receivable_recovery_rs": 0.0,
+              "energy_kwh": 0.0,
+              "outage_hours": 31.733333333333338,
+              "customer_outage_hours": 67020.8
+            }
+          }
+        }
+      ],
+      "benefits": {
+        "low": {
+          "cash_rs": 40154938.449999996,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 40154938.449999996,
+          "energy_kwh": 0.0,
+          "outage_hours": 37.7775,
+          "customer_outage_hours": 86650.1925,
+          "payback_years": 1.7432475979800688,
+          "first_year_capex_recovery_pct": 57.36419778571428,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        },
+        "base": {
+          "cash_rs": 61429903.15,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 61429903.15,
+          "energy_kwh": 0.0,
+          "outage_hours": 48.27125,
+          "customer_outage_hours": 110719.69041666668,
+          "payback_years": 1.1395101800677347,
+          "first_year_capex_recovery_pct": 87.7570045,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        },
+        "high": {
+          "cash_rs": 82704867.85,
+          "cabling_cash_rs": 0.0,
+          "receivable_recovery_rs": 82704867.85,
+          "energy_kwh": 0.0,
+          "outage_hours": 58.765,
+          "customer_outage_hours": 134789.18833333335,
+          "payback_years": 0.8463830705461917,
+          "first_year_capex_recovery_pct": 118.1498112142857,
+          "payback_basis": "Conditional annual recurring-gap scenario; one-time receivable recovery alone does not establish multi-year payback"
+        }
+      },
+      "region_spend_m": {
+        "Central": 17,
+        "Industrial": 3,
+        "Rural": 36,
+        "Suburban": 14
+      },
+      "fairness": [
+        {
+          "region": "Central",
+          "spend_m": 17,
+          "spend_share_pct": 24.285714285714285,
+          "consumer_share_pct": 31.85060523715415,
+          "spend_to_consumer_share": 0.7624883139546962
+        },
+        {
+          "region": "Industrial",
+          "spend_m": 3,
+          "spend_share_pct": 4.285714285714286,
+          "consumer_share_pct": 8.802186264822135,
+          "spend_to_consumer_share": 0.486892023955697
+        },
+        {
+          "region": "Rural",
+          "spend_m": 36,
+          "spend_share_pct": 51.42857142857143,
+          "consumer_share_pct": 29.404953063241106,
+          "spend_to_consumer_share": 1.7489764842665865
+        },
+        {
+          "region": "Suburban",
+          "spend_m": 14,
+          "spend_share_pct": 20.0,
+          "consumer_share_pct": 29.94225543478261,
+          "spend_to_consumer_share": 0.667952353942144
+        }
+      ],
+      "objective_score": 2.4046327606725986,
+      "constraints": {
+        "budget_m": 70,
+        "all_regions_required": true,
+        "smart_community_exclusive": true
+      },
+      "selection_method": "Exact multiple-choice dynamic programming at Rs1m budget increments; global optimum for this stated additive objective"
+    },
+    "description": "Original uncorrected data with the Rs 70m budget and all-region condition, isolating budget/constraint effects from the metering correction"
+  },
+  "priority_changes": [
+    {
+      "feeder_id": "F01",
+      "feeder_name": "Clocktower Feeder",
+      "region": "Central",
+      "before_priority": 79.375,
+      "after_priority": 79.375,
+      "before_loss_pct": 22.881418991515176,
+      "after_loss_pct": 22.881418991515176
+    },
+    {
+      "feeder_id": "F02",
+      "feeder_name": "Library Feeder",
+      "region": "Central",
+      "before_priority": 63.25000000000001,
+      "after_priority": 63.25000000000001,
+      "before_loss_pct": 17.080464273697505,
+      "after_loss_pct": 17.080464273697505
+    },
+    {
+      "feeder_id": "F03",
+      "feeder_name": "Museum Feeder",
+      "region": "Central",
+      "before_priority": 44.375,
+      "after_priority": 44.375,
+      "before_loss_pct": 20.048865544684347,
+      "after_loss_pct": 20.048865544684347
+    },
+    {
+      "feeder_id": "F04",
+      "feeder_name": "Old Bazaar Feeder",
+      "region": "Central",
+      "before_priority": 75.75,
+      "after_priority": 75.75,
+      "before_loss_pct": 35.23222870400321,
+      "after_loss_pct": 35.23222870400321
+    },
+    {
+      "feeder_id": "F05",
+      "feeder_name": "City Park Feeder",
+      "region": "Central",
+      "before_priority": 33.5,
+      "after_priority": 33.5,
+      "before_loss_pct": 14.90041147442562,
+      "after_loss_pct": 14.90041147442562
+    },
+    {
+      "feeder_id": "F06",
+      "feeder_name": "Station Feeder",
+      "region": "Central",
+      "before_priority": 41.75,
+      "after_priority": 41.75,
+      "before_loss_pct": 13.588347614840036,
+      "after_loss_pct": 13.588347614840036
+    },
+    {
+      "feeder_id": "F07",
+      "feeder_name": "Court Road Feeder",
+      "region": "Central",
+      "before_priority": 29.250000000000004,
+      "after_priority": 30.000000000000004,
+      "before_loss_pct": 12.40901530324254,
+      "after_loss_pct": 12.40901530324254
+    },
+    {
+      "feeder_id": "F08",
+      "feeder_name": "Fountain Feeder",
+      "region": "Central",
+      "before_priority": 43.25,
+      "after_priority": 43.25,
+      "before_loss_pct": 19.29419957093618,
+      "after_loss_pct": 19.29419957093618
+    },
+    {
+      "feeder_id": "F09",
+      "feeder_name": "Stadium Feeder",
+      "region": "Central",
+      "before_priority": 32.0,
+      "after_priority": 32.75,
+      "before_loss_pct": 12.663743896304002,
+      "after_loss_pct": 12.663743896304002
+    },
+    {
+      "feeder_id": "F10",
+      "feeder_name": "Garden Feeder",
+      "region": "Central",
+      "before_priority": 49.0,
+      "after_priority": 49.0,
+      "before_loss_pct": 14.318007044126004,
+      "after_loss_pct": 14.318007044126004
+    },
+    {
+      "feeder_id": "F11",
+      "feeder_name": "Foundry Feeder",
+      "region": "Industrial",
+      "before_priority": 11.000000000000002,
+      "after_priority": 11.75,
+      "before_loss_pct": 10.598451590874967,
+      "after_loss_pct": 10.598451590874967
+    },
+    {
+      "feeder_id": "F12",
+      "feeder_name": "Textile Feeder",
+      "region": "Industrial",
+      "before_priority": 35.62499999999999,
+      "after_priority": 35.62499999999999,
+      "before_loss_pct": 14.973005070946167,
+      "after_loss_pct": 14.973005070946167
+    },
+    {
+      "feeder_id": "F13",
+      "feeder_name": "Cement Feeder",
+      "region": "Industrial",
+      "before_priority": 10.0,
+      "after_priority": 10.0,
+      "before_loss_pct": 5.82573683729456,
+      "after_loss_pct": 5.82573683729456
+    },
+    {
+      "feeder_id": "F14",
+      "feeder_name": "Warehouse Feeder",
+      "region": "Industrial",
+      "before_priority": 31.75,
+      "after_priority": 31.75,
+      "before_loss_pct": 6.5538897770074005,
+      "after_loss_pct": 6.5538897770074005
+    },
+    {
+      "feeder_id": "F15",
+      "feeder_name": "Dry Port Feeder",
+      "region": "Industrial",
+      "before_priority": 60.25,
+      "after_priority": 61.0,
+      "before_loss_pct": 12.735576405561748,
+      "after_loss_pct": 12.735576405561748
+    },
+    {
+      "feeder_id": "F16",
+      "feeder_name": "Steel Yard Feeder",
+      "region": "Industrial",
+      "before_priority": 44.25,
+      "after_priority": 44.99999999999999,
+      "before_loss_pct": 9.873287539211734,
+      "after_loss_pct": 9.873287539211734
+    },
+    {
+      "feeder_id": "F17",
+      "feeder_name": "Packaging Feeder",
+      "region": "Industrial",
+      "before_priority": 32.50000000000001,
+      "after_priority": 33.25,
+      "before_loss_pct": 10.942478156416142,
+      "after_loss_pct": 10.942478156416142
+    },
+    {
+      "feeder_id": "F18",
+      "feeder_name": "Chemical Feeder",
+      "region": "Industrial",
+      "before_priority": 8.5,
+      "after_priority": 8.5,
+      "before_loss_pct": 4.883336935269557,
+      "after_loss_pct": 4.883336935269557
+    },
+    {
+      "feeder_id": "F19",
+      "feeder_name": "Assembly Feeder",
+      "region": "Industrial",
+      "before_priority": 27.750000000000004,
+      "after_priority": 27.750000000000004,
+      "before_loss_pct": 15.141861235702345,
+      "after_loss_pct": 15.141861235702345
+    },
+    {
+      "feeder_id": "F20",
+      "feeder_name": "Cold Store Feeder",
+      "region": "Industrial",
+      "before_priority": 41.25,
+      "after_priority": 42.0,
+      "before_loss_pct": 10.878512442693012,
+      "after_loss_pct": 10.878512442693012
+    },
+    {
+      "feeder_id": "F21",
+      "feeder_name": "Hillview Feeder",
+      "region": "Suburban",
+      "before_priority": 46.37499999999999,
+      "after_priority": 46.37499999999999,
+      "before_loss_pct": 22.339832333250058,
+      "after_loss_pct": 22.339832333250058
+    },
+    {
+      "feeder_id": "F22",
+      "feeder_name": "Lakeside Feeder",
+      "region": "Suburban",
+      "before_priority": 51.24999999999999,
+      "after_priority": 51.24999999999999,
+      "before_loss_pct": 22.381605885823294,
+      "after_loss_pct": 22.381605885823294
+    },
+    {
+      "feeder_id": "F23",
+      "feeder_name": "Greenfield Feeder",
+      "region": "Suburban",
+      "before_priority": 70.375,
+      "after_priority": 71.125,
+      "before_loss_pct": 28.16259700892602,
+      "after_loss_pct": 28.16259700892602
+    },
+    {
+      "feeder_id": "F24",
+      "feeder_name": "Sunrise Feeder",
+      "region": "Suburban",
+      "before_priority": 23.874999999999996,
+      "after_priority": 23.874999999999996,
+      "before_loss_pct": 13.555115750387703,
+      "after_loss_pct": 13.555115750387703
+    },
+    {
+      "feeder_id": "F25",
+      "feeder_name": "Maple Feeder",
+      "region": "Suburban",
+      "before_priority": 66.875,
+      "after_priority": 67.625,
+      "before_loss_pct": 32.25313787280725,
+      "after_loss_pct": 32.25313787280725
+    },
+    {
+      "feeder_id": "F26",
+      "feeder_name": "Orchard Feeder",
+      "region": "Suburban",
+      "before_priority": 41.0,
+      "after_priority": 41.75,
+      "before_loss_pct": 10.163730917424463,
+      "after_loss_pct": 10.163730917424463
+    },
+    {
+      "feeder_id": "F27",
+      "feeder_name": "Riverside Feeder",
+      "region": "Suburban",
+      "before_priority": 45.125,
+      "after_priority": 45.125,
+      "before_loss_pct": 8.779854826919918,
+      "after_loss_pct": 8.779854826919918
+    },
+    {
+      "feeder_id": "F28",
+      "feeder_name": "Valley Feeder",
+      "region": "Suburban",
+      "before_priority": 32.75,
+      "after_priority": 32.75,
+      "before_loss_pct": 15.167989338320002,
+      "after_loss_pct": 15.167989338320002
+    },
+    {
+      "feeder_id": "F29",
+      "feeder_name": "Meadow Feeder",
+      "region": "Suburban",
+      "before_priority": 73.87499999999999,
+      "after_priority": 74.625,
+      "before_loss_pct": 27.34285586583863,
+      "after_loss_pct": 27.34285586583863
+    },
+    {
+      "feeder_id": "F30",
+      "feeder_name": "Pinewood Feeder",
+      "region": "Suburban",
+      "before_priority": 82.9375,
+      "after_priority": 83.6875,
+      "before_loss_pct": 28.914931511285257,
+      "after_loss_pct": 28.914931511285257
+    },
+    {
+      "feeder_id": "F31",
+      "feeder_name": "Canal Feeder",
+      "region": "Rural",
+      "before_priority": 75.0,
+      "after_priority": 75.0,
+      "before_loss_pct": 26.914000392273056,
+      "after_loss_pct": 23.737783642993207
+    },
+    {
+      "feeder_id": "F32",
+      "feeder_name": "Windmill Feeder",
+      "region": "Rural",
+      "before_priority": 68.4375,
+      "after_priority": 68.4375,
+      "before_loss_pct": 27.13929581446155,
+      "after_loss_pct": 24.025812299836744
+    },
+    {
+      "feeder_id": "F33",
+      "feeder_name": "Harvest Feeder",
+      "region": "Rural",
+      "before_priority": 53.25000000000001,
+      "after_priority": 52.5,
+      "before_loss_pct": 26.71843633289999,
+      "after_loss_pct": 23.12593279027157
+    },
+    {
+      "feeder_id": "F34",
+      "feeder_name": "Tubewell Feeder",
+      "region": "Rural",
+      "before_priority": 78.12500000000001,
+      "after_priority": 78.12500000000001,
+      "before_loss_pct": 26.21816449186088,
+      "after_loss_pct": 23.088902640231282
+    },
+    {
+      "feeder_id": "F35",
+      "feeder_name": "Brick Kiln Feeder",
+      "region": "Rural",
+      "before_priority": 87.74999999999999,
+      "after_priority": 87.0,
+      "before_loss_pct": 28.141941626431336,
+      "after_loss_pct": 25.125026979755912
+    },
+    {
+      "feeder_id": "F36",
+      "feeder_name": "Well Side Feeder",
+      "region": "Rural",
+      "before_priority": 86.375,
+      "after_priority": 84.875,
+      "before_loss_pct": 31.35790031273784,
+      "after_loss_pct": 28.12226403262491
+    },
+    {
+      "feeder_id": "F37",
+      "feeder_name": "Pasture Feeder",
+      "region": "Rural",
+      "before_priority": 33.0,
+      "after_priority": 26.999999999999996,
+      "before_loss_pct": 12.949570531871139,
+      "after_loss_pct": 8.90645613634211
+    },
+    {
+      "feeder_id": "F38",
+      "feeder_name": "Barrage Feeder",
+      "region": "Rural",
+      "before_priority": 54.87499999999999,
+      "after_priority": 55.62499999999999,
+      "before_loss_pct": 26.50290635424756,
+      "after_loss_pct": 23.388453720761802
+    },
+    {
+      "feeder_id": "F39",
+      "feeder_name": "Stonebridge Feeder",
+      "region": "Rural",
+      "before_priority": 91.125,
+      "after_priority": 91.125,
+      "before_loss_pct": 32.21486827354622,
+      "after_loss_pct": 29.294620409838096
+    },
+    {
+      "feeder_id": "F40",
+      "feeder_name": "Mango Grove Feeder",
+      "region": "Rural",
+      "before_priority": 93.24999999999999,
+      "after_priority": 92.5,
+      "before_loss_pct": 34.04876052998752,
+      "after_loss_pct": 31.015067926751055
+    }
+  ],
+  "public_message": "The board lost Rs 30m of funding. Corrected Rural meter data reduce the recorded energy gap; this is a measurement correction, not proof of improved service or reduced wrongdoing. All four regions still receive at least one improvement. Deferred feeders retain documented needs and must receive explanations, safety maintenance and a review date.",
+  "uncertainties": [
+    "The 14% correction applies to supplied energy only; it does not improve outages, collections or transformer loading.",
+    "The confirmed regional correction does not validate every remaining reading or tell us what share of residual unbilled energy is technical loss, meter error or unauthorized use.",
+    "Lower regional loss percentages can change relative priority without removing reliability or payment problems.",
+    "Effects remain uncertain; cash is gross and conditional, not a forecast of net profit. One-off arrears recovery cannot be repeated indefinitely.",
+    "At least one improvement per region is a representation constraint, not a proof of demographic fairness; disadvantaged groups are identified by location and deferred service, not assumed income or blame."
+  ]
+}

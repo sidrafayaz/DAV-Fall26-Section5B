@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="215" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 215" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="215"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-215)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="151" width="154" height="50" style="stroke: rgb(83%,87%,90%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="0" y="197" width="154" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<text x="9" y="180" style="font-family: ManropeBold; font-size: 8.4px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,360) scale(1,-1)">RAW EVIDENCE</text>
+			<text x="9" y="164" style="font-family: Manrope; font-size: 8px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,328) scale(1,-1)">5 sources + field context</text>
+			<rect x="178" y="151" width="154" height="50" style="stroke: rgb(83%,87%,90%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="178" y="197" width="154" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<text x="187" y="180" style="font-family: ManropeBold; font-size: 8.4px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,360) scale(1,-1)">AUDIT AND CONFORM</text>
+			<text x="187" y="164" style="font-family: Manrope; font-size: 8px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,328) scale(1,-1)">Units / aliases / timestamps</text>
+			<rect x="356" y="151" width="154" height="50" style="stroke: rgb(83%,87%,90%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="356" y="197" width="154" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<text x="365" y="180" style="font-family: ManropeBold; font-size: 8.4px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,360) scale(1,-1)">TRUSTED TABLES</text>
+			<text x="365" y="164" style="font-family: Manrope; font-size: 8px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,328) scale(1,-1)">Feeder / month / event grains</text>
+			<rect x="0" y="60" width="154" height="50" style="stroke: rgb(83%,87%,90%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="0" y="106" width="154" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<text x="9" y="89" style="font-family: ManropeBold; font-size: 8.4px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,178) scale(1,-1)">TEST AND EXPLAIN</text>
+			<text x="9" y="73" style="font-family: Manrope; font-size: 8px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">Missingness / comparisons</text>
+			<rect x="178" y="60" width="154" height="50" style="stroke: rgb(83%,87%,90%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="178" y="106" width="154" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<text x="187" y="89" style="font-family: ManropeBold; font-size: 8.4px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,178) scale(1,-1)">PLAN UNDER Rs 70m</text>
+			<text x="187" y="73" style="font-family: Manrope; font-size: 8px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">Feasible low / base / high</text>
+			<rect x="356" y="60" width="154" height="50" style="stroke: rgb(83%,87%,90%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="356" y="106" width="154" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<text x="365" y="89" style="font-family: ManropeBold; font-size: 8.4px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,178) scale(1,-1)">TWO AUDIENCES</text>
+			<text x="365" y="73" style="font-family: Manrope; font-size: 8px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,146) scale(1,-1)">Boardroom / citizen visual</text>
+			<path d="M 154,176 L 178,176 Z" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="178 176, 173 179, 173 173" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<path d="M 332,176 L 356,176 Z" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="356 176, 351 179, 351 173" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<path d="M 433,151 L 433,133 Z" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 433,133 L 77,133 Z" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 77,133 L 77,110 Z" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="77 110, 74 115, 80 115" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<path d="M 154,85 L 178,85 Z" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="178 85, 173 88, 173 82" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<path d="M 332,85 L 356,85 Z" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="356 85, 351 88, 351 82" style="stroke: rgb(9%,40%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,40%,85%); fill-rule: evenodd;"/>
+			<text x="0" y="29" style="font-family: ManropeBold; font-size: 8px;fill: rgb(8%,47%,41%); stroke:none;" transform="translate(0,58) scale(1,-1)">SOURCE HASHES + ROW AUDIT + DECISION LOG + TESTS</text>
+			<text x="0" y="11" style="font-family: Manrope; font-size: 8.5px;fill: rgb(9%,18%,25%); stroke:none;" transform="translate(0,22) scale(1,-1)">Every published number is derived from the same generated dataset.</text>
+		</g>
+	</g>
+</svg>

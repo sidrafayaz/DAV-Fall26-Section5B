@@ -1,0 +1,1108 @@
+table,source_row,action,field,before,after,reason
+feeder_register,2,convert,transformer_capacity,500 kVA,500.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,3,convert,transformer_capacity,1575 kVA,1575.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,4,convert,transformer_capacity,1.575 MVA,1575.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,5,convert,transformer_capacity,600 kVA,600.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,6,convert,transformer_capacity,2225 kVA,2225.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,7,convert,transformer_capacity,1425 kVA,1425.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,8,convert,transformer_capacity,1100 kVA,1100.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,9,convert,transformer_capacity,2125 kVA,2125.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,10,convert,transformer_capacity,1800 kVA,1800.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,11,convert,transformer_capacity,1.225 MVA,1225.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,12,convert,transformer_capacity,2025 kVA,2025.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,13,convert,transformer_capacity,1250 kVA,1250.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,14,convert,transformer_capacity,1775 kVA,1775.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,15,convert,transformer_capacity,1150 kVA,1150.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,16,convert,transformer_capacity,1725 kVA,1725.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,17,convert,transformer_capacity,900 kVA,900.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,18,convert,transformer_capacity,1.7 MVA,1700.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,19,convert,transformer_capacity,1625 kVA,1625.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,20,convert,transformer_capacity,2300 kVA,2300.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,21,convert,transformer_capacity,1300 kVA,1300.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,22,convert,transformer_capacity,1625 kVA,1625.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,23,convert,transformer_capacity,1075 kVA,1075.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,24,convert,transformer_capacity,925 kVA,925.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,25,convert,transformer_capacity,1.4 MVA,1400.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,26,convert,transformer_capacity,575 kVA,575.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,27,convert,transformer_capacity,1325 kVA,1325.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,28,convert,transformer_capacity,600 kVA,600.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,29,convert,transformer_capacity,775 kVA,775.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,30,convert,transformer_capacity,1900 kVA,1900.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,31,convert,transformer_capacity,1000 kVA,1000.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,32,convert,transformer_capacity,0.925 MVA,925.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,33,convert,transformer_capacity,1000 kVA,1000.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,34,convert,transformer_capacity,2000 kVA,2000.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,35,convert,transformer_capacity,1300 kVA,1300.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,36,convert,transformer_capacity,325 kVA,325.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,37,convert,transformer_capacity,1250 kVA,1250.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,38,convert,transformer_capacity,950 kVA,950.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,39,convert,transformer_capacity,1.425 MVA,1425.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,40,convert,transformer_capacity,1200 kVA,1200.0,Normalize kVA; MVA multiplied by 1000
+feeder_register,41,convert,transformer_capacity,950 kVA,950.0,Normalize kVA; MVA multiplied by 1000
+energy_records,247,remove,row,"{'feeder_name': 'Assembly Feeder', 'month': '2025-10', 'energy_supplied': 349632.0, 'energy_billed': 288679.0, 'energy_unit': 'kWh', 'peak_load': 930.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,271,remove,row,"{'feeder_name': 'Foundry Feeder', 'month': '2025-11', 'energy_supplied': 333199.0, 'energy_billed': 289994.0, 'energy_unit': 'kWh', 'peak_load': 924.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,288,remove,row,"{'feeder_name': 'Steel Yard Feeder', 'month': '2025-01', 'energy_supplied': 208940.0, 'energy_billed': 190815.0, 'energy_unit': 'kWh', 'peak_load': 578.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,294,remove,row,"{'feeder_name': 'Stonebridge Feeder', 'month': '2025-04', 'energy_supplied': 301875.0, 'energy_billed': 222982.0, 'energy_unit': 'kWh', 'peak_load': 815.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,321,remove,row,"{'feeder_name': 'Lakeside Feeder', 'month': '2025-12', 'energy_supplied': 276157.0, 'energy_billed': 215724.0, 'energy_unit': 'kWh', 'peak_load': 764.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,342,remove,row,"{'feeder_name': 'Cold Store Feeder', 'month': '2025-05', 'energy_supplied': 358408.0, 'energy_billed': 311586.0, 'energy_unit': 'kWh', 'peak_load': 982.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,351,remove,row,"{'feeder_name': 'Packaging Feeder', 'month': '2025-04', 'energy_supplied': 323982.0, 'energy_billed': 283295.0, 'energy_unit': 'kWh', 'peak_load': 902.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,409,remove,row,"{'feeder_name': 'Packaging Feeder', 'month': '2025-03', 'energy_supplied': 293656.0, 'energy_billed': 265087.0, 'energy_unit': 'kWh', 'peak_load': 803.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,424,remove,row,"{'feeder_name': 'Well Side Feeder', 'month': '2025-01', 'energy_supplied': 275075.0, 'energy_billed': 196031.0, 'energy_unit': 'kWh', 'peak_load': 775.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,431,remove,row,"{'feeder_name': 'Meadow Feeder  ', 'month': '2025-04', 'energy_supplied': 397668.0, 'energy_billed': 289303.0, 'energy_unit': 'kWh', 'peak_load': 1082.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,433,remove,row,"{'feeder_name': 'Museum Feeder', 'month': '2025-02', 'energy_supplied': 260621.0, 'energy_billed': 213294.0, 'energy_unit': 'kWh', 'peak_load': 685.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,477,remove,row,"{'feeder_name': 'Lakeside Feeder', 'month': '2025-03', 'energy_supplied': 233635.0, 'energy_billed': 175342.0, 'energy_unit': 'kWh', 'peak_load': 633.0, 'load_unit': 'kW'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+energy_records,9,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,21,normalize,feeder_name,LIBRARY FEEDER,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,27,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,35,normalize,feeder_name,Meadow Feeder  ,Meadow Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,37,normalize,feeder_name,cold store feeder,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,47,normalize,feeder_name,Packaging Feeder  ,Packaging Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,59,normalize,feeder_name,Packaging,Packaging Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,77,normalize,feeder_name,Garden Fdr,Garden Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,83,normalize,feeder_name,museum feeder,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,87,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,91,normalize,feeder_name,Fountain-Feeder,Fountain Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,119,normalize,feeder_name,Well-Side-Feeder,Well Side Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,128,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,149,normalize,feeder_name,Warehouse,Warehouse Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,176,normalize,feeder_name,CHEMICAL FEEDER,Chemical Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,178,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,200,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,203,normalize,feeder_name,dry port feeder,Dry Port Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,207,normalize,feeder_name,GREENFIELD FEEDER,Greenfield Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,224,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,234,normalize,feeder_name,Valley-Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,245,normalize,feeder_name,Barrage,Barrage Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,265,normalize,feeder_name,Foundry Fdr,Foundry Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,269,normalize,feeder_name,Maple,Maple Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,283,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,284,normalize,feeder_name,Well Side,Well Side Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,302,normalize,feeder_name,fountain feeder,Fountain Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,338,normalize,feeder_name,Meadow-Feeder,Meadow Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,352,normalize,feeder_name,Brick Kiln,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,363,normalize,feeder_name,Brick Kiln Feeder  ,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,376,normalize,feeder_name,canal feeder,Canal Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,388,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,390,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,393,normalize,feeder_name,maple feeder,Maple Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,394,normalize,feeder_name,Orchard-Feeder,Orchard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,421,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,438,normalize,feeder_name,Textile,Textile Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,442,normalize,feeder_name,ORCHARD FEEDER,Orchard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,459,normalize,feeder_name,Barrage-Feeder,Barrage Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,466,normalize,feeder_name,cold store feeder,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,468,normalize,feeder_name,Orchard-Feeder,Orchard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,475,normalize,feeder_name,Foundry Fdr,Foundry Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,478,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,486,normalize,feeder_name,PASTURE FEEDER,Pasture Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+energy_records,20,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,21,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,34,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,54,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,61,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,71,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,90,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,93,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,130,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,131,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,139,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,141,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,146,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,147,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,155,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,160,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,173,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,178,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,184,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,185,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,189,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,191,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,205,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,213,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,215,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,233,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,234,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,242,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,245,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,254,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,283,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,284,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,287,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,292,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,312,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,317,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,329,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,341,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,349,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,359,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,364,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,371,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,378,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,386,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,387,convert,load_unit,MW,kW,Peak load multiplied by 1000
+energy_records,390,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,394,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,405,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,444,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,446,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,459,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,469,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,475,convert,energy_unit,MWh,kWh,Supplied and billed energy multiplied by 1000
+energy_records,42,retain_unknown,billed_kwh,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,58,quarantine_balance,balance,25417.0,ratio unavailable,"Could be timing/meter mismatch; retain readings, do not label theft or clip loss to zero"
+energy_records,65,retain_unknown,supplied_kwh,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,82,retain_unknown,supplied_kwh,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,87,quarantine_balance,balance,49448.0,ratio unavailable,"Could be timing/meter mismatch; retain readings, do not label theft or clip loss to zero"
+energy_records,120,retain_flagged,reading,235526.0,235526.0,October field note unverified; retain with sensitivity analysis
+energy_records,121,retain_unknown,peak_load_kw,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,124,retain_unknown,supplied_kwh,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,129,retain_unknown,supplied_kwh,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,168,retain_unknown,peak_load_kw,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,182,quarantine_value,supplied_kwh,-207584.0,null,Negative physical reading unsupported; original remains in audit/raw
+energy_records,186,retain_unknown,peak_load_kw,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,195,quarantine_balance,balance,68847.0,ratio unavailable,"Could be timing/meter mismatch; retain readings, do not label theft or clip loss to zero"
+energy_records,264,quarantine_balance,balance,60284.0,ratio unavailable,"Could be timing/meter mismatch; retain readings, do not label theft or clip loss to zero"
+energy_records,273,retain_unknown,supplied_kwh,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,282,quarantine_balance,balance,37339.0,ratio unavailable,"Could be timing/meter mismatch; retain readings, do not label theft or clip loss to zero"
+energy_records,322,quarantine_value,supplied_kwh,-268721.0,null,Negative physical reading unsupported; original remains in audit/raw
+energy_records,334,exclude_comparison,balance,301812.0,partial coverage,6 May field note confirms meter replacement and partial-month supply; retain but exclude from loss comparisons
+energy_records,376,retain_unknown,peak_load_kw,missing,null,No unsupported imputation; excluded only from measures requiring field
+energy_records,439,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,231,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,127,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,307,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,151,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,379,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,277,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,402,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+energy_records,66,retain_flagged,reading,"(276157.0, 215724.0, 764.0)","(276157.0, 215724.0, 764.0)",Three or more consecutive identical energy/load triplets; retain pending meter verification
+billing_records,179,remove,row,"{'feeder_name': 'Steel Yard Feeder', 'month': '2025-05', 'tariff_category': 'Domestic', 'amount_billed_rs': 906600, 'amount_paid_rs': 886853.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,203,remove,row,"{'feeder_name': 'Packaging Feeder', 'month': '2025-11', 'tariff_category': 'Domestic', 'amount_billed_rs': 913103, 'amount_paid_rs': 764236.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,250,remove,row,"{'feeder_name': 'Cement Feeder', 'month': '2025-11', 'tariff_category': 'Industrial', 'amount_billed_rs': 7206025, 'amount_paid_rs': 6549782.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,349,remove,row,"{'feeder_name': 'Foundry Feeder', 'month': '2025-08', 'tariff_category': 'Industrial', 'amount_billed_rs': 14770195, 'amount_paid_rs': 14545449.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,350,remove,row,"{'feeder_name': 'Textile Fdr', 'month': '2025-01', 'tariff_category': 'Commercial', 'amount_billed_rs': 1586792, 'amount_paid_rs': 1395207.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,388,remove,row,"{'feeder_name': 'Fountain Feeder', 'month': '2025-05', 'tariff_category': 'Commercial', 'amount_billed_rs': 8535841, 'amount_paid_rs': 7225334.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,420,remove,row,"{'feeder_name': 'City Park Feeder', 'month': '2025-05', 'tariff_category': 'Commercial', 'amount_billed_rs': 10172894, 'amount_paid_rs': 8782279.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,512,remove,row,"{'feeder_name': 'Stadium Feeder', 'month': '2025-06', 'tariff_category': 'Domestic', 'amount_billed_rs': 8110021, 'amount_paid_rs': 7113279.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,555,remove,row,"{'feeder_name': 'Sunrise Feeder', 'month': '2025-11', 'tariff_category': 'Commercial', 'amount_billed_rs': 2218831, 'amount_paid_rs': 2117275.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,717,remove,row,"{'feeder_name': 'Maple Feeder', 'month': '2025-09', 'tariff_category': 'Dom.', 'amount_billed_rs': 2278274, 'amount_paid_rs': 1759836.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,734,remove,row,"{'feeder_name': 'Heritage Feeder', 'month': '2025-12', 'tariff_category': 'Commercial', 'amount_billed_rs': 4036448, 'amount_paid_rs': 3569014.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,741,remove,row,"{'feeder_name': 'Packaging Feeder', 'month': '2025-08', 'tariff_category': 'Domestic', 'amount_billed_rs': 1419880, 'amount_paid_rs': 1165317.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,750,remove,row,"{'feeder_name': 'Hillview Feeder', 'month': '2025-12', 'tariff_category': 'domestic', 'amount_billed_rs': 6461191, 'amount_paid_rs': 5789287.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,787,remove,row,"{'feeder_name': 'Packaging Feeder', 'month': '2025-07', 'tariff_category': 'industrial', 'amount_billed_rs': 12941384, 'amount_paid_rs': 11116238.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,812,remove,row,"{'feeder_name': 'Pasture Feeder', 'month': '2025-08', 'tariff_category': 'Domestic', 'amount_billed_rs': 3488542, 'amount_paid_rs': 3272386.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,824,remove,row,"{'feeder_name': 'Riverside Feeder', 'month': '2025-05', 'tariff_category': 'Commercial', 'amount_billed_rs': 1560065, 'amount_paid_rs': 1448487.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,856,remove,row,"{'feeder_name': 'pasture feeder', 'month': '2025-01', 'tariff_category': 'Agricultural', 'amount_billed_rs': 1409570, 'amount_paid_rs': 1351698.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,887,remove,row,"{'feeder_name': 'Packaging Feeder', 'month': '2025-03', 'tariff_category': 'Commercial', 'amount_billed_rs': 2119479, 'amount_paid_rs': 1796419.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,911,remove,row,"{'feeder_name': 'Foundry Feeder', 'month': '2025-02', 'tariff_category': 'Commercial', 'amount_billed_rs': 2553671, 'amount_paid_rs': 2400686.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,953,remove,row,"{'feeder_name': 'Steel Yard Feeder', 'month': '2025-01', 'tariff_category': 'Domestic', 'amount_billed_rs': 639427, 'amount_paid_rs': 615658.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,991,remove,row,"{'feeder_name': 'Packaging Feeder', 'month': '2025-05', 'tariff_category': 'Domestic', 'amount_billed_rs': 1179204, 'amount_paid_rs': 1038645.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,1008,remove,row,"{'feeder_name': 'Fountain Feeder', 'month': '2025-11', 'tariff_category': 'Domestic', 'amount_billed_rs': 5166260, 'amount_paid_rs': 4352748.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,1038,remove,row,"{'feeder_name': 'Cold Store Feeder', 'month': '2025-11', 'tariff_category': 'Commercial', 'amount_billed_rs': 2004453, 'amount_paid_rs': 1847727.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,1056,remove,row,"{'feeder_name': 'Warehouse Feeder', 'month': '2025-09', 'tariff_category': 'Industrial', 'amount_billed_rs': 10641581, 'amount_paid_rs': 9783683.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,1069,remove,row,"{'feeder_name': 'Pinewood Feeder', 'month': '2025-06', 'tariff_category': 'Commercial', 'amount_billed_rs': 2523344, 'amount_paid_rs': 1763658.0}",duplicate excluded,Exact duplicate only; first source occurrence retained
+billing_records,44,normalize,feeder_name,Cold Store Fdr,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,50,normalize,feeder_name,TUBEWELL FEEDER,Tubewell Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,53,normalize,feeder_name,Meadow,Meadow Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,66,normalize,feeder_name,pasture feeder,Pasture Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,68,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,75,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,82,normalize,feeder_name,Clocktower Feeder  ,Clocktower Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,89,normalize,feeder_name,Canal Feeder  ,Canal Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,92,normalize,feeder_name,Meadow-Feeder,Meadow Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,94,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,98,normalize,feeder_name,WAREHOUSE FEEDER,Warehouse Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,126,normalize,feeder_name,STATION FEEDER,Station Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,142,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,146,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,147,normalize,feeder_name,orchard feeder,Orchard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,149,normalize,feeder_name,STONEBRIDGE FEEDER,Stonebridge Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,155,normalize,feeder_name,steel yard feeder,Steel Yard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,174,normalize,feeder_name,CANAL FEEDER,Canal Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,201,normalize,feeder_name,Pasture Feeder  ,Pasture Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,221,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,227,normalize,feeder_name,Warehouse-Feeder,Warehouse Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,235,normalize,feeder_name,Harvest,Harvest Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,245,normalize,feeder_name,Windmill Fdr,Windmill Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,248,normalize,feeder_name,RIVERSIDE FEEDER,Riverside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,254,normalize,feeder_name,ASSEMBLY FEEDER,Assembly Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,256,normalize,feeder_name,Old Bazaar Feeder  ,Old Bazaar Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,260,normalize,feeder_name,GREENFIELD FEEDER,Greenfield Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,267,normalize,feeder_name,Maple Fdr,Maple Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,274,normalize,feeder_name,Garden-Feeder,Garden Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,289,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,308,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,310,normalize,feeder_name,Library,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,317,normalize,feeder_name,Textile Fdr,Textile Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,323,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,324,normalize,feeder_name,Lakeside Fdr,Lakeside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,341,normalize,feeder_name,OLD BAZAAR FEEDER,Old Bazaar Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,356,normalize,feeder_name,Tubewell Feeder  ,Tubewell Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,361,normalize,feeder_name,Cold Store Fdr,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,362,normalize,feeder_name,OLD BAZAAR FEEDER,Old Bazaar Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,365,normalize,feeder_name,Chemical,Chemical Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,371,normalize,feeder_name,Textile-Feeder,Textile Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,416,normalize,feeder_name,Hillview-Feeder,Hillview Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,425,normalize,feeder_name,Assembly-Feeder,Assembly Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,438,normalize,feeder_name,Foundry Feeder  ,Foundry Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,459,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,501,normalize,feeder_name,Brick-Kiln-Feeder,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,502,normalize,feeder_name,Cement Feeder  ,Cement Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,530,normalize,feeder_name,Cold Store Feeder  ,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,533,normalize,feeder_name,MANGO GROVE FEEDER,Mango Grove Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,546,normalize,feeder_name,Pinewood Fdr,Pinewood Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,550,normalize,feeder_name,Stadium Feeder  ,Stadium Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,558,normalize,feeder_name,greenfield feeder,Greenfield Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,574,normalize,feeder_name,Assembly Feeder  ,Assembly Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,575,normalize,feeder_name,Chemical-Feeder,Chemical Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,598,normalize,feeder_name,Brick-Kiln-Feeder,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,620,normalize,feeder_name,Garden Fdr,Garden Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,632,normalize,feeder_name,WELL SIDE FEEDER,Well Side Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,636,normalize,feeder_name,Cement Feeder  ,Cement Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,641,normalize,feeder_name,Tubewell Fdr,Tubewell Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,643,normalize,feeder_name,windmill feeder,Windmill Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,660,normalize,feeder_name,Court-Road-Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,663,normalize,feeder_name,Museum Feeder  ,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,664,normalize,feeder_name,Windmill Feeder  ,Windmill Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,679,normalize,feeder_name,Well Side Feeder  ,Well Side Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,688,normalize,feeder_name,Harvest-Feeder,Harvest Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,701,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,708,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,715,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,719,normalize,feeder_name,packaging feeder,Packaging Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,725,normalize,feeder_name,harvest feeder,Harvest Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,748,normalize,feeder_name,OLD BAZAAR FEEDER,Old Bazaar Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,749,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,757,normalize,feeder_name,Cold Store Fdr,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,770,normalize,feeder_name,Museum Fdr,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,794,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,802,normalize,feeder_name,Chemical Feeder  ,Chemical Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,823,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,838,normalize,feeder_name,RIVERSIDE FEEDER,Riverside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,839,normalize,feeder_name,New Valley Feeder  ,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,861,normalize,feeder_name,Harvest,Harvest Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,864,normalize,feeder_name,court road feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,866,normalize,feeder_name,Museum Fdr,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,867,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,868,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,869,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,886,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,888,normalize,feeder_name,foundry feeder,Foundry Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,900,normalize,feeder_name,Orchard-Feeder,Orchard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,901,normalize,feeder_name,LAKESIDE FEEDER,Lakeside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,916,normalize,feeder_name,Museum,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,935,normalize,feeder_name,Windmill,Windmill Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,937,normalize,feeder_name,pasture feeder,Pasture Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,939,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,952,normalize,feeder_name,Museum Feeder  ,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,959,normalize,feeder_name,Sunrise,Sunrise Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,984,normalize,feeder_name,Cement,Cement Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,988,normalize,feeder_name,CITY PARK FEEDER,City Park Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1001,normalize,feeder_name,MANGO GROVE FEEDER,Mango Grove Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1003,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1010,normalize,feeder_name,Station Feeder  ,Station Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1029,normalize,feeder_name,textile feeder,Textile Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1034,normalize,feeder_name,Valley Feeder  ,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1039,normalize,feeder_name,COLD STORE FEEDER,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1050,normalize,feeder_name,Library-Feeder,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1066,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,1100,normalize,feeder_name,Steel Yard Fdr,Steel Yard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+billing_records,9,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,42,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,61,normalize,tariff_category,Ind.,Industrial,Canonical tariff labels
+billing_records,103,normalize,tariff_category,COMMERCIAL,Commercial,Canonical tariff labels
+billing_records,103,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,128,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,130,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,232,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,247,normalize,tariff_category,AGRICULTURAL,Agricultural,Canonical tariff labels
+billing_records,249,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,324,normalize,tariff_category,Dom.,Domestic,Canonical tariff labels
+billing_records,326,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,338,normalize,tariff_category,COMMERCIAL,Commercial,Canonical tariff labels
+billing_records,366,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,391,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,414,normalize,tariff_category,Dom.,Domestic,Canonical tariff labels
+billing_records,489,normalize,tariff_category,Dom.,Domestic,Canonical tariff labels
+billing_records,513,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,550,normalize,tariff_category,Dom.,Domestic,Canonical tariff labels
+billing_records,606,normalize,tariff_category,COMMERCIAL,Commercial,Canonical tariff labels
+billing_records,608,normalize,tariff_category,industrial,Industrial,Canonical tariff labels
+billing_records,627,normalize,tariff_category,domestic,Domestic,Canonical tariff labels
+billing_records,645,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,665,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,698,normalize,tariff_category,domestic,Domestic,Canonical tariff labels
+billing_records,748,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,766,normalize,tariff_category,DOMESTIC,Domestic,Canonical tariff labels
+billing_records,852,normalize,tariff_category,COMMERCIAL,Commercial,Canonical tariff labels
+billing_records,876,normalize,tariff_category,Dom.,Domestic,Canonical tariff labels
+billing_records,885,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,902,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,931,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,945,normalize,tariff_category,agricultural,Agricultural,Canonical tariff labels
+billing_records,958,retain_unknown,amount_paid_rs,missing,null,Unknown payment excluded from both numerator and matching denominator; never assume nonpayment
+billing_records,960,normalize,tariff_category,DOMESTIC,Domestic,Canonical tariff labels
+billing_records,1026,normalize,tariff_category,agricultural,Agricultural,Canonical tariff labels
+billing_records,1039,normalize,tariff_category,domestic,Domestic,Canonical tariff labels
+billing_records,1094,normalize,tariff_category,industrial,Industrial,Canonical tariff labels
+outage_logs,33,remove,row,"{'outage_id': 'OUT00031', 'feeder_name': 'Clocktower Feeder', 'start_time': '27/06/2025 09:25', 'restoration_time': '27/06/2025 09:51', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,61,remove,row,"{'outage_id': 'OUT00058', 'feeder_name': 'Clocktower Feeder', 'start_time': '2025-11-16 15:30', 'restoration_time': '2025-11-16 19:55', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,75,remove,row,"{'outage_id': 'OUT00071', 'feeder_name': 'Library Feeder', 'start_time': '2025-04-17 15:45', 'restoration_time': '2025-04-17 16:15', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,123,remove,row,"{'outage_id': 'OUT00118', 'feeder_name': 'Museum Feeder', 'start_time': '2025-03-09 00:45', 'restoration_time': '2025-03-09 01:17', 'reported_cause': 'storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,173,remove,row,"{'outage_id': 'OUT00167', 'feeder_name': 'Old Bazaar Feeder', 'start_time': '2025-10-27 02:05', 'restoration_time': '2025-10-27 02:35', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,183,remove,row,"{'outage_id': 'OUT00176', 'feeder_name': 'City Park Feeder  ', 'start_time': '2025-03-19 11:40', 'restoration_time': '2025-03-19 12:23', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,196,remove,row,"{'outage_id': 'OUT00188', 'feeder_name': 'City Park Feeder', 'start_time': '2025-07-06 00:40', 'restoration_time': '2025-07-06 01:52', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,207,remove,row,"{'outage_id': 'OUT00198', 'feeder_name': 'City Park Feeder', 'start_time': '2025-11-15 10:25', 'restoration_time': '2025-11-15 11:21', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,279,remove,row,"{'outage_id': 'OUT00269', 'feeder_name': 'Heritage Feeder', 'start_time': '2025-08-24 19:15', 'restoration_time': '2025-08-24 20:00', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,310,remove,row,"{'outage_id': 'OUT00299', 'feeder_name': 'Fountain Feeder', 'start_time': '2025-06-20 14:40', 'restoration_time': '2025-06-20 17:47', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,331,remove,row,"{'outage_id': 'OUT00319', 'feeder_name': 'Fountain Feeder', 'start_time': '2025-12-18 09:50', 'restoration_time': '2025-12-18 10:39', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,342,remove,row,"{'outage_id': 'OUT00329', 'feeder_name': 'Stadium Feeder', 'start_time': '2025-07-27 21:15', 'restoration_time': '2025-07-27 22:16', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,347,remove,row,"{'outage_id': 'OUT00333', 'feeder_name': 'Stadium Feeder', 'start_time': '08/07/2025 08:00', 'restoration_time': '08/07/2025 10:22', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,364,remove,row,"{'outage_id': 'OUT00349', 'feeder_name': 'Garden Feeder', 'start_time': '05/01/2025 20:30', 'restoration_time': '05/01/2025 20:54', 'reported_cause': 'TRANSFORMER FAULT'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,386,remove,row,"{'outage_id': 'OUT00370', 'feeder_name': 'Garden Feeder', 'start_time': '2025-06-28 18:40', 'restoration_time': '2025-06-28 20:18', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,420,remove,row,"{'outage_id': 'OUT00403', 'feeder_name': 'Foundry Feeder', 'start_time': '2025-05-18 01:35', 'restoration_time': '2025-05-18 03:38', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,446,remove,row,"{'outage_id': 'OUT00428', 'feeder_name': 'Textile Feeder', 'start_time': '2025-07-20 01:00', 'restoration_time': '2025-07-20 01:30', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,476,remove,row,"{'outage_id': 'OUT00457', 'feeder_name': 'Cement Feeder', 'start_time': '2025-04-13 09:40', 'restoration_time': '2025-04-13 10:14', 'reported_cause': 'Cable damage'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,542,remove,row,"{'outage_id': 'OUT00522', 'feeder_name': 'Dry Port Feeder', 'start_time': '2025-03-16 21:35', 'restoration_time': '2025-03-16 22:39', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,560,remove,row,"{'outage_id': 'OUT00539', 'feeder_name': 'Dry Port Feeder', 'start_time': '2025-06-16 05:52', 'restoration_time': '2025-06-16 05:10', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,593,remove,row,"{'outage_id': 'OUT00571', 'feeder_name': 'Dry Port Feeder', 'start_time': '2025-11-19 02:55', 'restoration_time': '2025-11-19 06:15', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,694,remove,row,"{'outage_id': 'OUT00671', 'feeder_name': 'Chemical Feeder', 'start_time': '2025-01-29 20:00', 'restoration_time': '2025-01-29 21:12', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,722,remove,row,"{'outage_id': 'OUT00698', 'feeder_name': 'Chemical Feeder', 'start_time': '27/11/2025 10:10', 'restoration_time': '27/11/2025 11:05', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,730,remove,row,"{'outage_id': 'OUT00705', 'feeder_name': 'Assembly Feeder', 'start_time': '2025-01-02 18:00', 'restoration_time': '2025-01-02 19:14', 'reported_cause': 'Cable damage'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,794,remove,row,"{'outage_id': 'OUT00768', 'feeder_name': 'Cold Store Feeder', 'start_time': '2025-07-01 07:40', 'restoration_time': '2025-07-01 08:37', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,824,remove,row,"{'outage_id': 'OUT00797', 'feeder_name': 'Hillview Feeder', 'start_time': '2025-06-07 23:35', 'restoration_time': '2025-06-08 00:02', 'reported_cause': 'Cable damage'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,837,remove,row,"{'outage_id': 'OUT00809', 'feeder_name': 'Hillview Feeder', 'start_time': '2025-10-15 10:55', 'restoration_time': '2025-10-15 12:08', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,844,remove,row,"{'outage_id': 'OUT00815', 'feeder_name': 'Hillview Feeder', 'start_time': '2025-12-27 08:05', 'restoration_time': '2025-12-27 08:54', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,859,remove,row,"{'outage_id': 'OUT00829', 'feeder_name': 'Lakeside Feeder', 'start_time': '2025-07-12 17:30', 'restoration_time': '2025-07-12 17:54', 'reported_cause': 'Cable damage'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,883,remove,row,"{'outage_id': 'OUT00852', 'feeder_name': 'Lakeside Feeder', 'start_time': '2025-12-14 18:15', 'restoration_time': '2025-12-14 20:16', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,887,remove,row,"{'outage_id': 'OUT00855', 'feeder_name': 'Greenfield Feeder', 'start_time': '19/01/2025 16:25', 'restoration_time': '19/01/2025 17:11', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,909,remove,row,"{'outage_id': 'OUT00876', 'feeder_name': 'Greenfield Feeder', 'start_time': '2025-08-09 17:20', 'restoration_time': '2025-08-09 18:55', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,935,remove,row,"{'outage_id': 'OUT00901', 'feeder_name': 'Sunrise Feeder', 'start_time': '2025-04-30 23:40', 'restoration_time': '2025-05-01 00:39', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,941,remove,row,"{'outage_id': 'OUT00906', 'feeder_name': 'Sunrise Feeder', 'start_time': '2025-05-22 15:40', 'restoration_time': '2025-05-22 17:10', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1006,remove,row,"{'outage_id': 'OUT00970', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-05-11 18:05', 'restoration_time': '2025-05-11 18:49', 'reported_cause': 'Cable damage'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1010,remove,row,"{'outage_id': 'OUT00973', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-05-28 14:45', 'restoration_time': '2025-05-28 15:41', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1021,remove,row,"{'outage_id': 'OUT00983', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-07-25 15:50', 'restoration_time': '2025-07-25 18:35', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1023,remove,row,"{'outage_id': 'OUT00984', 'feeder_name': 'Orchard Feeder', 'start_time': '2025-07-21 08:40', 'restoration_time': '2025-07-21 09:27', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1047,remove,row,"{'outage_id': 'OUT01007', 'feeder_name': 'Riverside Feeder', 'start_time': '2025-01-24 14:05', 'restoration_time': '2025-01-24 15:24', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1102,remove,row,"{'outage_id': 'OUT01061', 'feeder_name': 'Valley Feeder', 'start_time': '2025-02-06 05:45', 'restoration_time': '2025-02-06 06:27', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1187,remove,row,"{'outage_id': 'OUT01145', 'feeder_name': 'Pinewood Feeder', 'start_time': '2025-02-05 09:10', 'restoration_time': '2025-02-05 10:15', 'reported_cause': 'Storm'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1273,remove,row,"{'outage_id': 'OUT01230', 'feeder_name': 'Canal Feeder', 'start_time': '2025-07-10 17:25', 'restoration_time': '2025-07-10 20:02', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1276,remove,row,"{'outage_id': 'OUT01232', 'feeder_name': 'Canal Feeder', 'start_time': '2025-07-06 19:55', 'restoration_time': '2025-07-06 20:59', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1300,remove,row,"{'outage_id': 'OUT01255', 'feeder_name': 'Canal Feeder', 'start_time': '2025-10-08 04:45', 'restoration_time': '2025-10-08 07:32', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1320,remove,row,"{'outage_id': 'OUT01274', 'feeder_name': 'Windmill Feeder', 'start_time': '2025-03-12 16:15', 'restoration_time': '2025-03-12 19:19', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1359,remove,row,"{'outage_id': 'OUT01312', 'feeder_name': 'Windmill Feeder', 'start_time': '2025-12-25 15:30', 'restoration_time': '2025-12-25 16:32', 'reported_cause': 'Cable damage'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1371,remove,row,"{'outage_id': 'OUT01323', 'feeder_name': 'Harvest Feeder', 'start_time': '07/03/2025 02:15', 'restoration_time': '07/03/2025 02:57', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1377,remove,row,"{'outage_id': 'OUT01328', 'feeder_name': 'Harvest Feeder', 'start_time': '2025-04-01 21:30', 'restoration_time': '2025-04-01 22:58', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1407,remove,row,"{'outage_id': 'OUT01357', 'feeder_name': 'Harvest Feeder', 'start_time': '2025-11-27 21:20', 'restoration_time': '2025-11-27 22:17', 'reported_cause': 'Cable damage'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1459,remove,row,"{'outage_id': 'OUT01408', 'feeder_name': 'Tubewell Feeder', 'start_time': '2025-07-25 11:25', 'restoration_time': '2025-07-25 14:16', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1570,remove,row,"{'outage_id': 'OUT01518', 'feeder_name': 'Brick Kiln Feeder', 'start_time': '2025-12-28 10:40', 'restoration_time': '2025-12-28 11:21', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1692,remove,row,"{'outage_id': 'OUT01639', 'feeder_name': 'Barrage Feeder', 'start_time': '2025-02-25 20:50', 'restoration_time': '2025-02-25 21:33', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1745,remove,row,"{'outage_id': 'OUT01691', 'feeder_name': 'Stonebridge Feeder', 'start_time': '2025-04-19 14:30', 'restoration_time': '2025-04-19 16:06', 'reported_cause': 'Transformer fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1769,remove,row,"{'outage_id': 'OUT01714', 'feeder_name': 'Stonebridge Feeder', 'start_time': '2025-06-01 20:15', 'restoration_time': '2025-06-01 22:58', 'reported_cause': 'LINE FAULT'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1783,remove,row,"{'outage_id': 'OUT01727', 'feeder_name': 'Stonebridge Feeder', 'start_time': '2025-07-28 19:55', 'restoration_time': '2025-07-28 21:48', 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1791,remove,row,"{'outage_id': 'OUT01734', 'feeder_name': 'STONEBRIDGE FEEDER', 'start_time': '2025-08-31 16:10', 'restoration_time': '2025-08-31 17:11', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1807,remove,row,"{'outage_id': 'OUT01749', 'feeder_name': 'Stonebridge Feeder', 'start_time': '25/12/2025 18:10', 'restoration_time': '25/12/2025 20:26', 'reported_cause': 'Planned maintenance'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1837,remove,row,"{'outage_id': 'OUT01778', 'feeder_name': 'Mango Grove Feeder', 'start_time': '2025-06-25 02:35', 'restoration_time': '2025-06-25 04:03', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1858,remove,row,"{'outage_id': 'OUT01798', 'feeder_name': 'Mango Grove Feeder', 'start_time': '16/08/2025 09:35', 'restoration_time': '16/08/2025 10:31', 'reported_cause': 'Overload'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,1874,remove,row,"{'outage_id': 'OUT01813', 'feeder_name': 'Mango Grove Feeder', 'start_time': '2025-11-08 10:50', 'restoration_time': nan, 'reported_cause': 'Line fault'}",duplicate excluded,Exact duplicate only; first source occurrence retained
+outage_logs,16,normalize,feeder_name,Clocktower Fdr,Clocktower Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,22,normalize,feeder_name,clocktower feeder,Clocktower Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,55,normalize,feeder_name,CLOCKTOWER FEEDER,Clocktower Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,56,normalize,feeder_name,Clocktower Fdr,Clocktower Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,63,normalize,feeder_name,CLOCKTOWER FEEDER,Clocktower Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,86,normalize,feeder_name,LIBRARY FEEDER,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,94,normalize,feeder_name,LIBRARY FEEDER,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,100,normalize,feeder_name,LIBRARY FEEDER,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,109,normalize,feeder_name,LIBRARY FEEDER,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,115,normalize,feeder_name,Library Feeder  ,Library Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,120,normalize,feeder_name,Museum-Feeder,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,132,normalize,feeder_name,Museum Fdr,Museum Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,153,normalize,feeder_name,Old Bazaar Feeder  ,Old Bazaar Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,163,normalize,feeder_name,old bazaar feeder,Old Bazaar Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,165,normalize,feeder_name,OLD BAZAAR FEEDER,Old Bazaar Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,181,normalize,feeder_name,City-Park-Feeder,City Park Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,182,normalize,feeder_name,City Park Feeder  ,City Park Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,198,normalize,feeder_name,City-Park-Feeder,City Park Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,225,normalize,feeder_name,Station Feeder  ,Station Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,232,normalize,feeder_name,station feeder,Station Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,246,normalize,feeder_name,Station Feeder  ,Station Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,256,normalize,feeder_name,Court Road Fdr,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,260,normalize,feeder_name,Court Road,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,272,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,273,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,274,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,275,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,276,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,277,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,278,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,280,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,281,normalize,feeder_name,Heritage-Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,282,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,283,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,284,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,285,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,286,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,287,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,288,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,289,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,290,normalize,feeder_name,Heritage Feeder,Court Road Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,296,normalize,feeder_name,Fountain,Fountain Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,315,normalize,feeder_name,fountain feeder,Fountain Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,340,normalize,feeder_name,Stadium,Stadium Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,350,normalize,feeder_name,Stadium,Stadium Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,381,normalize,feeder_name,Garden,Garden Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,391,normalize,feeder_name,Garden Feeder  ,Garden Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,400,normalize,feeder_name,Garden Fdr,Garden Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,403,normalize,feeder_name,Garden-Feeder,Garden Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,430,normalize,feeder_name,Foundry Fdr,Foundry Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,485,normalize,feeder_name,Cement,Cement Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,511,normalize,feeder_name,Warehouse-Feeder,Warehouse Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,522,normalize,feeder_name,WAREHOUSE FEEDER,Warehouse Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,528,normalize,feeder_name,Warehouse Feeder  ,Warehouse Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,539,normalize,feeder_name,Dry Port,Dry Port Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,558,normalize,feeder_name,Dry Port,Dry Port Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,581,normalize,feeder_name,Dry-Port-Feeder,Dry Port Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,590,normalize,feeder_name,Dry Port,Dry Port Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,605,normalize,feeder_name,Steel-Yard-Feeder,Steel Yard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,616,normalize,feeder_name,Steel-Yard-Feeder,Steel Yard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,624,normalize,feeder_name,Steel Yard Fdr,Steel Yard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,643,normalize,feeder_name,Steel-Yard-Feeder,Steel Yard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,652,normalize,feeder_name,Steel-Yard-Feeder,Steel Yard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,732,normalize,feeder_name,ASSEMBLY FEEDER,Assembly Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,753,normalize,feeder_name,Assembly Fdr,Assembly Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,804,normalize,feeder_name,Cold Store,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,809,normalize,feeder_name,Cold Store Feeder  ,Cold Store Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,822,normalize,feeder_name,Hillview,Hillview Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,835,normalize,feeder_name,Hillview-Feeder,Hillview Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,860,normalize,feeder_name,Lakeside-Feeder,Lakeside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,865,normalize,feeder_name,LAKESIDE FEEDER,Lakeside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,870,normalize,feeder_name,Lakeside,Lakeside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,894,normalize,feeder_name,Greenfield Fdr,Greenfield Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,920,normalize,feeder_name,GREENFIELD FEEDER,Greenfield Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,924,normalize,feeder_name,greenfield feeder,Greenfield Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,931,normalize,feeder_name,sunrise feeder,Sunrise Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,955,normalize,feeder_name,Sunrise-Feeder,Sunrise Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,965,normalize,feeder_name,Maple Feeder  ,Maple Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1003,normalize,feeder_name,Orchard-Feeder,Orchard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1024,normalize,feeder_name,Orchard Fdr,Orchard Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1049,normalize,feeder_name,Riverside,Riverside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1081,normalize,feeder_name,riverside feeder,Riverside Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1099,normalize,feeder_name,Valley-Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1106,normalize,feeder_name,VALLEY FEEDER,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1113,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1114,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1115,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1116,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1117,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1118,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1119,normalize,feeder_name,New Valley Feeder  ,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1120,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1121,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1122,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1123,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1124,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1125,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1126,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1127,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1128,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1129,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1130,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1131,normalize,feeder_name,New Valley Feeder,Valley Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1148,normalize,feeder_name,MEADOW FEEDER,Meadow Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1176,normalize,feeder_name,Meadow Fdr,Meadow Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1181,normalize,feeder_name,Meadow-Feeder,Meadow Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1204,normalize,feeder_name,PINEWOOD FEEDER,Pinewood Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1209,normalize,feeder_name,Pinewood Fdr,Pinewood Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1226,normalize,feeder_name,Pinewood,Pinewood Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1229,normalize,feeder_name,Pinewood Feeder  ,Pinewood Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1232,normalize,feeder_name,Pinewood Fdr,Pinewood Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1244,normalize,feeder_name,Canal Feeder  ,Canal Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1266,normalize,feeder_name,CANAL FEEDER,Canal Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1302,normalize,feeder_name,CANAL FEEDER,Canal Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1306,normalize,feeder_name,Canal Fdr,Canal Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1317,normalize,feeder_name,Windmill Feeder  ,Windmill Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1350,normalize,feeder_name,Windmill-Feeder,Windmill Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1438,normalize,feeder_name,Tubewell Feeder  ,Tubewell Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1441,normalize,feeder_name,Tubewell Fdr,Tubewell Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1447,normalize,feeder_name,Tubewell Feeder  ,Tubewell Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1477,normalize,feeder_name,tubewell feeder,Tubewell Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1482,normalize,feeder_name,brick kiln feeder,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1497,normalize,feeder_name,Brick Kiln Feeder  ,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1506,normalize,feeder_name,Brick-Kiln-Feeder,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1511,normalize,feeder_name,Brick Kiln,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1528,normalize,feeder_name,Brick Kiln Fdr,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1535,normalize,feeder_name,Brick Kiln Fdr,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1565,normalize,feeder_name,Brick Kiln,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1572,normalize,feeder_name,BRICK KILN FEEDER,Brick Kiln Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1657,normalize,feeder_name,pasture feeder,Pasture Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1659,normalize,feeder_name,Pasture-Feeder,Pasture Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1675,normalize,feeder_name,Pasture Fdr,Pasture Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1690,normalize,feeder_name,barrage feeder,Barrage Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1716,normalize,feeder_name,Barrage,Barrage Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1719,normalize,feeder_name,Barrage-Feeder,Barrage Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1720,normalize,feeder_name,Barrage Feeder  ,Barrage Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1747,normalize,feeder_name,Stonebridge Feeder  ,Stonebridge Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1760,normalize,feeder_name,Stonebridge Fdr,Stonebridge Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1780,normalize,feeder_name,stonebridge feeder,Stonebridge Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1790,normalize,feeder_name,STONEBRIDGE FEEDER,Stonebridge Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1803,normalize,feeder_name,Stonebridge,Stonebridge Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1872,normalize,feeder_name,MANGO GROVE FEEDER,Mango Grove Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,1881,normalize,feeder_name,Mango Grove Fdr,Mango Grove Feeder,Register identity; case/spacing/hyphen/Fdr variants or documented July rename
+outage_logs,15,normalize_date,start_time,05/05/2025 04:55,2025-05-05 04:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,21,normalize_date,start_time,29/05/2025 11:55,2025-05-29 11:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,24,normalize_date,start_time,05/06/2025 18:45,2025-06-05 18:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,32,normalize_date,start_time,27/06/2025 09:25,2025-06-27 09:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,50,normalize_date,start_time,05/09/2025 13:55,2025-09-05 13:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,56,normalize_date,start_time,24/10/2025 07:05,2025-10-24 07:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,88,normalize_date,start_time,17/08/2025 03:05,2025-08-17 03:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,106,normalize_date,start_time,21/10/2025 16:30,2025-10-21 16:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,120,normalize_date,start_time,22/02/2025 08:05,2025-02-22 08:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,124,normalize_date,start_time,09/03/2025 01:50,2025-03-09 01:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,141,normalize_date,start_time,24/09/2025 13:15,2025-09-24 13:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,147,normalize_date,start_time,22/11/2025 18:50,2025-11-22 18:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,161,normalize_date,start_time,29/05/2025 07:20,2025-05-29 07:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,171,normalize_date,start_time,24/09/2025 05:40,2025-09-24 05:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,176,normalize_date,start_time,29/11/2025 02:55,2025-11-29 02:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,180,normalize_date,start_time,18/02/2025 12:25,2025-02-18 12:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,185,normalize_date,start_time,05/03/2025 07:55,2025-03-05 07:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,214,normalize_date,start_time,21/01/2025 16:15,2025-01-21 16:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,219,normalize_date,start_time,27/02/2025 20:20,2025-02-27 20:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,222,normalize_date,start_time,05/05/2025 20:35,2025-05-05 20:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,223,normalize_date,start_time,28/05/2025 09:55,2025-05-28 09:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,225,normalize_date,start_time,07/06/2025 16:25,2025-06-07 16:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,242,normalize_date,start_time,10/09/2025 19:10,2025-09-10 19:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,254,normalize_date,start_time,02/01/2025 22:25,2025-01-02 22:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,264,normalize_date,start_time,05/04/2025 10:05,2025-04-05 10:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,304,normalize_date,start_time,23/05/2025 16:25,2025-05-23 16:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,305,normalize_date,start_time,25/05/2025 21:55,2025-05-25 21:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,315,normalize_date,start_time,25/07/2025 09:25,2025-07-25 09:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,318,normalize_date,start_time,22/08/2025 11:00,2025-08-22 11:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,328,normalize_date,start_time,24/12/2025 05:20,2025-12-24 05:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,346,normalize_date,start_time,08/07/2025 08:00,2025-07-08 08:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,350,normalize_date,start_time,10/07/2025 07:45,2025-07-10 07:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,363,normalize_date,start_time,05/01/2025 20:30,2025-01-05 20:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,369,normalize_date,start_time,05/02/2025 11:35,2025-02-05 11:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,391,normalize_date,start_time,23/07/2025 13:50,2025-07-23 13:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,393,normalize_date,start_time,08/07/2025 00:45,2025-07-08 00:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,410,normalize_date,start_time,06/02/2025 10:20,2025-02-06 10:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,425,normalize_date,start_time,03/08/2025 04:40,2025-08-03 04:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,434,normalize_date,start_time,11/01/2025 07:15,2025-01-11 07:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,436,normalize_date,start_time,23/01/2025 03:20,2025-01-23 03:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,449,normalize_date,start_time,27/07/2025 23:25,2025-07-27 23:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,455,normalize_date,start_time,28/08/2025 23:20,2025-08-28 23:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,460,normalize_date,start_time,07/10/2025 21:55,2025-10-07 21:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,470,normalize_date,start_time,02/02/2025 18:50,2025-02-02 18:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,479,normalize_date,start_time,25/05/2025 21:45,2025-05-25 21:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,493,normalize_date,start_time,02/10/2025 11:35,2025-10-02 11:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,506,normalize_date,start_time,05/04/2025 15:20,2025-04-05 15:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,540,normalize_date,start_time,01/03/2025 12:35,2025-03-01 12:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,549,normalize_date,start_time,15/05/2025 03:25,2025-05-15 03:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,550,normalize_date,start_time,04/05/2025 05:10,2025-05-04 05:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,557,normalize_date,start_time,20/05/2025 14:05,2025-05-20 14:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,572,normalize_date,start_time,07/07/2025 02:15,2025-07-07 02:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,577,normalize_date,start_time,19/07/2025 20:10,2025-07-19 20:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,585,normalize_date,start_time,29/08/2025 07:00,2025-08-29 07:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,597,normalize_date,start_time,27/12/2025 09:25,2025-12-27 09:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,612,normalize_date,start_time,13/05/2025 08:15,2025-05-13 08:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,626,normalize_date,start_time,10/06/2025 02:10,2025-06-10 02:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,634,normalize_date,start_time,15/07/2025 13:50,2025-07-15 13:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,637,normalize_date,start_time,20/08/2025 00:50,2025-08-20 00:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,642,normalize_date,start_time,22/09/2025 08:50,2025-09-22 08:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,658,normalize_date,start_time,15/01/2025 22:00,2025-01-15 22:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,670,normalize_date,start_time,06/04/2025 21:15,2025-04-06 21:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,676,normalize_date,start_time,17/06/2025 12:45,2025-06-17 12:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,689,normalize_date,start_time,25/01/2025 12:00,2025-01-25 12:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,692,normalize_date,start_time,08/01/2025 08:05,2025-01-08 08:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,695,normalize_date,start_time,19/02/2025 02:20,2025-02-19 02:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,702,normalize_date,start_time,27/04/2025 10:35,2025-04-27 10:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,710,normalize_date,start_time,01/06/2025 01:20,2025-06-01 01:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,713,normalize_date,start_time,02/08/2025 08:50,2025-08-02 08:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,714,normalize_date,start_time,24/10/2025 00:00,2025-10-24 00:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,721,normalize_date,start_time,27/11/2025 10:10,2025-11-27 10:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,725,normalize_date,start_time,12/12/2025 22:20,2025-12-12 22:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,756,normalize_date,start_time,09/09/2025 13:20,2025-09-09 13:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,771,normalize_date,start_time,19/02/2025 07:20,2025-02-19 07:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,780,normalize_date,start_time,20/04/2025 17:55,2025-04-20 17:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,795,normalize_date,start_time,24/07/2025 01:55,2025-07-24 01:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,799,normalize_date,start_time,17/08/2025 14:00,2025-08-17 14:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,802,normalize_date,start_time,23/09/2025 00:00,2025-09-23 00:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,812,normalize_date,start_time,04/12/2025 04:25,2025-12-04 04:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,819,normalize_date,start_time,11/04/2025 10:10,2025-04-11 10:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,820,normalize_date,start_time,19/05/2025 09:40,2025-05-19 09:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,827,normalize_date,start_time,07/08/2025 03:00,2025-08-07 03:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,833,normalize_date,start_time,27/09/2025 22:35,2025-09-27 22:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,847,normalize_date,start_time,15/03/2025 00:55,2025-03-15 00:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,866,normalize_date,start_time,30/09/2025 06:15,2025-09-30 06:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,871,normalize_date,start_time,15/11/2025 14:45,2025-11-15 14:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,886,normalize_date,start_time,19/01/2025 16:25,2025-01-19 16:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,889,normalize_date,start_time,27/02/2025 15:10,2025-02-27 15:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,899,normalize_date,start_time,25/07/2025 12:50,2025-07-25 12:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,907,normalize_date,start_time,30/08/2025 20:20,2025-08-30 20:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,920,normalize_date,start_time,03/10/2025 09:40,2025-10-03 09:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,925,normalize_date,start_time,31/12/2025 17:30,2025-12-31 17:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,926,normalize_date,start_time,22/12/2025 16:50,2025-12-22 16:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,932,normalize_date,start_time,15/04/2025 08:55,2025-04-15 08:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,938,normalize_date,start_time,20/05/2025 19:40,2025-05-20 19:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,954,normalize_date,start_time,23/08/2025 02:10,2025-08-23 02:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,967,normalize_date,start_time,13/02/2025 13:20,2025-02-13 13:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,971,normalize_date,start_time,30/03/2025 08:30,2025-03-30 08:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,977,normalize_date,start_time,07/05/2025 14:50,2025-05-07 14:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1025,normalize_date,start_time,15/07/2025 14:40,2025-07-15 14:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1034,normalize_date,start_time,21/08/2025 21:35,2025-08-21 21:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1067,normalize_date,start_time,03/06/2025 17:05,2025-06-03 17:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1070,normalize_date,start_time,03/06/2025 11:40,2025-06-03 11:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1087,normalize_date,start_time,12/08/2025 07:15,2025-08-12 07:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1089,normalize_date,start_time,05/08/2025 05:30,2025-08-05 05:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1114,normalize_date,start_time,17/07/2025 03:30,2025-07-17 03:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1120,normalize_date,start_time,10/09/2025 16:35,2025-09-10 16:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1129,normalize_date,start_time,04/11/2025 02:45,2025-11-04 02:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1137,normalize_date,start_time,24/02/2025 12:25,2025-02-24 12:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1149,normalize_date,start_time,13/05/2025 18:45,2025-05-13 18:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1150,normalize_date,start_time,16/05/2025 13:10,2025-05-16 13:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1157,normalize_date,start_time,02/06/2025 03:15,2025-06-02 03:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1182,normalize_date,start_time,22/12/2025 21:50,2025-12-22 21:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1226,normalize_date,start_time,23/09/2025 10:00,2025-09-23 10:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1228,normalize_date,start_time,07/09/2025 17:45,2025-09-07 17:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1231,normalize_date,start_time,30/10/2025 08:45,2025-10-30 08:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1247,normalize_date,start_time,27/02/2025 21:05,2025-02-27 21:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1252,normalize_date,start_time,01/03/2025 14:25,2025-03-01 14:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1266,normalize_date,start_time,23/07/2025 09:40,2025-07-23 09:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1288,normalize_date,start_time,10/09/2025 03:40,2025-09-10 03:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1293,normalize_date,start_time,07/09/2025 00:45,2025-09-07 00:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1295,normalize_date,start_time,01/10/2025 22:40,2025-10-01 22:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1298,normalize_date,start_time,16/10/2025 16:10,2025-10-16 16:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1301,normalize_date,start_time,29/11/2025 03:50,2025-11-29 03:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1305,normalize_date,start_time,11/12/2025 05:15,2025-12-11 05:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1307,normalize_date,start_time,03/01/2025 08:30,2025-01-03 08:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1313,normalize_date,start_time,02/02/2025 06:15,2025-02-02 06:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1315,normalize_date,start_time,22/03/2025 10:55,2025-03-22 10:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1349,normalize_date,start_time,04/08/2025 16:50,2025-08-04 16:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1354,normalize_date,start_time,25/10/2025 23:10,2025-10-25 23:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1362,normalize_date,start_time,04/01/2025 01:05,2025-01-04 01:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1370,normalize_date,start_time,07/03/2025 02:15,2025-03-07 02:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1378,normalize_date,start_time,22/04/2025 05:00,2025-04-22 05:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1383,normalize_date,start_time,06/05/2025 18:45,2025-05-06 18:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1386,normalize_date,start_time,09/06/2025 06:10,2025-06-09 06:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1389,normalize_date,start_time,10/06/2025 08:05,2025-06-10 08:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1390,normalize_date,start_time,11/07/2025 04:00,2025-07-11 04:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1395,normalize_date,start_time,28/08/2025 20:50,2025-08-28 20:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1430,normalize_date,start_time,24/05/2025 06:45,2025-05-24 06:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1434,normalize_date,start_time,20/05/2025 01:25,2025-05-20 01:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1446,normalize_date,start_time,04/06/2025 18:05,2025-06-04 18:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1461,normalize_date,start_time,23/08/2025 21:45,2025-08-23 21:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1465,normalize_date,start_time,18/08/2025 15:55,2025-08-18 15:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1467,normalize_date,start_time,06/08/2025 00:05,2025-08-06 00:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1468,normalize_date,start_time,22/08/2025 03:25,2025-08-22 03:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1470,normalize_date,start_time,07/09/2025 09:05,2025-09-07 09:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1471,normalize_date,start_time,17/09/2025 17:10,2025-09-17 17:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1474,normalize_date,start_time,18/11/2025 20:40,2025-11-18 20:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1488,normalize_date,start_time,22/02/2025 09:40,2025-02-22 09:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1504,normalize_date,start_time,03/05/2025 00:00,2025-05-03 00:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1524,normalize_date,start_time,29/07/2025 11:10,2025-07-29 11:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1527,normalize_date,start_time,01/07/2025 08:10,2025-07-01 08:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1550,normalize_date,start_time,18/09/2025 20:45,2025-09-18 20:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1556,normalize_date,start_time,26/10/2025 01:25,2025-10-26 01:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1563,normalize_date,start_time,07/11/2025 08:30,2025-11-07 08:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1566,normalize_date,start_time,21/12/2025 19:40,2025-12-21 19:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1568,normalize_date,start_time,26/12/2025 08:35,2025-12-26 08:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1573,normalize_date,start_time,02/12/2025 05:00,2025-12-02 05:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1583,normalize_date,start_time,05/03/2025 00:25,2025-03-05 00:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1585,normalize_date,start_time,15/03/2025 09:15,2025-03-15 09:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1605,normalize_date,start_time,30/07/2025 10:25,2025-07-30 10:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1610,normalize_date,start_time,19/07/2025 08:55,2025-07-19 08:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1619,normalize_date,start_time,03/08/2025 15:15,2025-08-03 15:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1633,normalize_date,start_time,18/12/2025 19:20,2025-12-18 19:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1649,normalize_date,start_time,28/06/2025 16:10,2025-06-28 16:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1659,normalize_date,start_time,23/09/2025 03:25,2025-09-23 03:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1671,normalize_date,start_time,23/11/2025 15:25,2025-11-23 15:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1674,normalize_date,start_time,03/11/2025 09:20,2025-11-03 09:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1702,normalize_date,start_time,05/05/2025 10:20,2025-05-05 10:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1723,normalize_date,start_time,03/12/2025 16:35,2025-12-03 16:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1729,normalize_date,start_time,23/01/2025 16:40,2025-01-23 16:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1749,normalize_date,start_time,15/05/2025 07:00,2025-05-15 07:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1752,normalize_date,start_time,06/05/2025 04:40,2025-05-06 04:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1759,normalize_date,start_time,10/06/2025 17:25,2025-06-10 17:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1785,normalize_date,start_time,18/07/2025 13:40,2025-07-18 13:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1796,normalize_date,start_time,24/09/2025 22:20,2025-09-24 22:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1806,normalize_date,start_time,25/12/2025 18:10,2025-12-25 18:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1811,normalize_date,start_time,19/01/2025 15:35,2025-01-19 15:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1812,normalize_date,start_time,23/01/2025 09:50,2025-01-23 09:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1857,normalize_date,start_time,16/08/2025 09:35,2025-08-16 09:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1862,normalize_date,start_time,25/09/2025 12:50,2025-09-25 12:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1863,normalize_date,start_time,13/09/2025 19:55,2025-09-13 19:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,15,normalize_date,restoration_time,05/05/2025 05:27,2025-05-05 05:27:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,21,normalize_date,restoration_time,29/05/2025 13:10,2025-05-29 13:10:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,24,normalize_date,restoration_time,05/06/2025 19:11,2025-06-05 19:11:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,32,normalize_date,restoration_time,27/06/2025 09:51,2025-06-27 09:51:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,50,normalize_date,restoration_time,05/09/2025 14:37,2025-09-05 14:37:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,56,normalize_date,restoration_time,24/10/2025 08:41,2025-10-24 08:41:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,88,normalize_date,restoration_time,17/08/2025 03:57,2025-08-17 03:57:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,106,normalize_date,restoration_time,21/10/2025 17:40,2025-10-21 17:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,120,normalize_date,restoration_time,22/02/2025 08:48,2025-02-22 08:48:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,124,normalize_date,restoration_time,09/03/2025 02:43,2025-03-09 02:43:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,141,normalize_date,restoration_time,24/09/2025 13:46,2025-09-24 13:46:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,147,normalize_date,restoration_time,22/11/2025 19:30,2025-11-22 19:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,161,normalize_date,restoration_time,29/05/2025 08:56,2025-05-29 08:56:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,171,normalize_date,restoration_time,24/09/2025 06:47,2025-09-24 06:47:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,176,normalize_date,restoration_time,29/11/2025 03:25,2025-11-29 03:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,180,normalize_date,restoration_time,18/02/2025 13:26,2025-02-18 13:26:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,185,normalize_date,restoration_time,05/03/2025 09:20,2025-03-05 09:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,214,normalize_date,restoration_time,21/01/2025 17:51,2025-01-21 17:51:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,219,normalize_date,restoration_time,28/02/2025 01:57,2025-02-28 01:57:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,222,normalize_date,restoration_time,06/05/2025 03:23,2025-05-06 03:23:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,223,normalize_date,restoration_time,28/05/2025 10:15,2025-05-28 10:15:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,225,normalize_date,restoration_time,07/06/2025 17:03,2025-06-07 17:03:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,242,normalize_date,restoration_time,10/09/2025 19:34,2025-09-10 19:34:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,254,normalize_date,restoration_time,02/01/2025 22:54,2025-01-02 22:54:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,264,normalize_date,restoration_time,05/04/2025 11:25,2025-04-05 11:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,304,normalize_date,restoration_time,23/05/2025 18:09,2025-05-23 18:09:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,305,normalize_date,restoration_time,25/05/2025 22:42,2025-05-25 22:42:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,315,normalize_date,restoration_time,25/07/2025 10:33,2025-07-25 10:33:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,318,normalize_date,restoration_time,22/08/2025 13:59,2025-08-22 13:59:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,328,normalize_date,restoration_time,24/12/2025 06:41,2025-12-24 06:41:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,346,normalize_date,restoration_time,08/07/2025 10:22,2025-07-08 10:22:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,350,normalize_date,restoration_time,10/07/2025 09:11,2025-07-10 09:11:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,363,normalize_date,restoration_time,05/01/2025 20:54,2025-01-05 20:54:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,369,normalize_date,restoration_time,05/02/2025 12:50,2025-02-05 12:50:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,391,normalize_date,restoration_time,23/07/2025 16:19,2025-07-23 16:19:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,393,normalize_date,restoration_time,08/07/2025 01:55,2025-07-08 01:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,410,normalize_date,restoration_time,06/02/2025 11:27,2025-02-06 11:27:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,425,normalize_date,restoration_time,03/08/2025 06:02,2025-08-03 06:02:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,434,normalize_date,restoration_time,11/01/2025 07:46,2025-01-11 07:46:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,436,normalize_date,restoration_time,23/01/2025 03:42,2025-01-23 03:42:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,449,normalize_date,restoration_time,28/07/2025 00:35,2025-07-28 00:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,455,normalize_date,restoration_time,29/08/2025 00:33,2025-08-29 00:33:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,460,normalize_date,restoration_time,07/10/2025 22:53,2025-10-07 22:53:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,470,normalize_date,restoration_time,02/02/2025 20:31,2025-02-02 20:31:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,479,normalize_date,restoration_time,26/05/2025 00:48,2025-05-26 00:48:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,493,normalize_date,restoration_time,02/10/2025 11:46,2025-10-02 11:46:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,506,normalize_date,restoration_time,05/04/2025 16:08,2025-04-05 16:08:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,540,normalize_date,restoration_time,01/03/2025 13:02,2025-03-01 13:02:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,549,normalize_date,restoration_time,15/05/2025 06:35,2025-05-15 06:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,550,normalize_date,restoration_time,04/05/2025 09:06,2025-05-04 09:06:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,557,normalize_date,restoration_time,20/05/2025 15:52,2025-05-20 15:52:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,572,normalize_date,restoration_time,07/07/2025 03:49,2025-07-07 03:49:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,577,normalize_date,restoration_time,19/07/2025 23:48,2025-07-19 23:48:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,585,normalize_date,restoration_time,29/08/2025 11:18,2025-08-29 11:18:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,597,normalize_date,restoration_time,27/12/2025 10:43,2025-12-27 10:43:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,612,normalize_date,restoration_time,13/05/2025 10:21,2025-05-13 10:21:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,626,normalize_date,restoration_time,10/06/2025 06:20,2025-06-10 06:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,634,normalize_date,restoration_time,15/07/2025 14:30,2025-07-15 14:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,637,normalize_date,restoration_time,20/08/2025 03:36,2025-08-20 03:36:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,642,normalize_date,restoration_time,22/09/2025 10:01,2025-09-22 10:01:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,658,normalize_date,restoration_time,15/01/2025 23:49,2025-01-15 23:49:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,670,normalize_date,restoration_time,06/04/2025 22:45,2025-04-06 22:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,676,normalize_date,restoration_time,17/06/2025 13:49,2025-06-17 13:49:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,689,normalize_date,restoration_time,25/01/2025 13:17,2025-01-25 13:17:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,692,normalize_date,restoration_time,08/01/2025 08:29,2025-01-08 08:29:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,695,normalize_date,restoration_time,19/02/2025 04:13,2025-02-19 04:13:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,702,normalize_date,restoration_time,27/04/2025 11:37,2025-04-27 11:37:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,710,normalize_date,restoration_time,01/06/2025 01:41,2025-06-01 01:41:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,713,normalize_date,restoration_time,02/08/2025 09:31,2025-08-02 09:31:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,714,normalize_date,restoration_time,24/10/2025 02:28,2025-10-24 02:28:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,721,normalize_date,restoration_time,27/11/2025 11:05,2025-11-27 11:05:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,725,normalize_date,restoration_time,12/12/2025 23:58,2025-12-12 23:58:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,756,normalize_date,restoration_time,09/09/2025 14:00,2025-09-09 14:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,771,normalize_date,restoration_time,19/02/2025 08:18,2025-02-19 08:18:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,780,normalize_date,restoration_time,20/04/2025 19:21,2025-04-20 19:21:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,795,normalize_date,restoration_time,24/07/2025 03:01,2025-07-24 03:01:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,799,normalize_date,restoration_time,17/08/2025 14:17,2025-08-17 14:17:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,802,normalize_date,restoration_time,23/09/2025 00:47,2025-09-23 00:47:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,812,normalize_date,restoration_time,04/12/2025 05:16,2025-12-04 05:16:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,819,normalize_date,restoration_time,11/04/2025 14:23,2025-04-11 14:23:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,820,normalize_date,restoration_time,19/05/2025 10:49,2025-05-19 10:49:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,827,normalize_date,restoration_time,07/08/2025 03:37,2025-08-07 03:37:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,833,normalize_date,restoration_time,28/09/2025 00:34,2025-09-28 00:34:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,847,normalize_date,restoration_time,15/03/2025 02:30,2025-03-15 02:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,866,normalize_date,restoration_time,30/09/2025 07:13,2025-09-30 07:13:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,871,normalize_date,restoration_time,15/11/2025 16:43,2025-11-15 16:43:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,886,normalize_date,restoration_time,19/01/2025 17:11,2025-01-19 17:11:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,889,normalize_date,restoration_time,27/02/2025 16:11,2025-02-27 16:11:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,899,normalize_date,restoration_time,25/07/2025 14:40,2025-07-25 14:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,907,normalize_date,restoration_time,30/08/2025 21:02,2025-08-30 21:02:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,920,normalize_date,restoration_time,03/10/2025 12:13,2025-10-03 12:13:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,925,normalize_date,restoration_time,31/12/2025 19:37,2025-12-31 19:37:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,926,normalize_date,restoration_time,22/12/2025 18:01,2025-12-22 18:01:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,932,normalize_date,restoration_time,15/04/2025 09:39,2025-04-15 09:39:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,938,normalize_date,restoration_time,20/05/2025 21:20,2025-05-20 21:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,954,normalize_date,restoration_time,23/08/2025 03:14,2025-08-23 03:14:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,967,normalize_date,restoration_time,13/02/2025 16:33,2025-02-13 16:33:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,971,normalize_date,restoration_time,30/03/2025 18:42,2025-03-30 18:42:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,977,normalize_date,restoration_time,07/05/2025 15:33,2025-05-07 15:33:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1025,normalize_date,restoration_time,15/07/2025 18:03,2025-07-15 18:03:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1034,normalize_date,restoration_time,22/08/2025 09:07,2025-08-22 09:07:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1067,normalize_date,restoration_time,03/06/2025 21:25,2025-06-03 21:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1070,normalize_date,restoration_time,03/06/2025 12:24,2025-06-03 12:24:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1087,normalize_date,restoration_time,12/08/2025 09:23,2025-08-12 09:23:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1089,normalize_date,restoration_time,05/08/2025 06:00,2025-08-05 06:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1114,normalize_date,restoration_time,17/07/2025 04:26,2025-07-17 04:26:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1120,normalize_date,restoration_time,10/09/2025 17:56,2025-09-10 17:56:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1129,normalize_date,restoration_time,04/11/2025 03:56,2025-11-04 03:56:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1137,normalize_date,restoration_time,24/02/2025 13:14,2025-02-24 13:14:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1149,normalize_date,restoration_time,13/05/2025 19:55,2025-05-13 19:55:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1150,normalize_date,restoration_time,16/05/2025 14:12,2025-05-16 14:12:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1157,normalize_date,restoration_time,02/06/2025 05:27,2025-06-02 05:27:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1182,normalize_date,restoration_time,22/12/2025 22:24,2025-12-22 22:24:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1226,normalize_date,restoration_time,23/09/2025 11:20,2025-09-23 11:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1228,normalize_date,restoration_time,07/09/2025 18:33,2025-09-07 18:33:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1231,normalize_date,restoration_time,30/10/2025 09:44,2025-10-30 09:44:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1247,normalize_date,restoration_time,27/02/2025 23:32,2025-02-27 23:32:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1252,normalize_date,restoration_time,01/03/2025 15:13,2025-03-01 15:13:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1266,normalize_date,restoration_time,23/07/2025 10:28,2025-07-23 10:28:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1288,normalize_date,restoration_time,10/09/2025 05:33,2025-09-10 05:33:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1293,normalize_date,restoration_time,07/09/2025 01:26,2025-09-07 01:26:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1295,normalize_date,restoration_time,02/10/2025 01:24,2025-10-02 01:24:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1298,normalize_date,restoration_time,16/10/2025 16:54,2025-10-16 16:54:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1301,normalize_date,restoration_time,29/11/2025 04:52,2025-11-29 04:52:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1305,normalize_date,restoration_time,11/12/2025 07:24,2025-12-11 07:24:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1307,normalize_date,restoration_time,03/01/2025 09:41,2025-01-03 09:41:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1313,normalize_date,restoration_time,02/02/2025 07:54,2025-02-02 07:54:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1315,normalize_date,restoration_time,22/03/2025 11:25,2025-03-22 11:25:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1349,normalize_date,restoration_time,04/08/2025 18:46,2025-08-04 18:46:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1354,normalize_date,restoration_time,25/10/2025 23:40,2025-10-25 23:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1362,normalize_date,restoration_time,04/01/2025 01:24,2025-01-04 01:24:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1370,normalize_date,restoration_time,07/03/2025 02:57,2025-03-07 02:57:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1378,normalize_date,restoration_time,22/04/2025 05:43,2025-04-22 05:43:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1383,normalize_date,restoration_time,06/05/2025 19:52,2025-05-06 19:52:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1386,normalize_date,restoration_time,09/06/2025 07:18,2025-06-09 07:18:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1389,normalize_date,restoration_time,10/06/2025 11:00,2025-06-10 11:00:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1390,normalize_date,restoration_time,11/07/2025 06:35,2025-07-11 06:35:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1395,normalize_date,restoration_time,28/08/2025 21:42,2025-08-28 21:42:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1430,normalize_date,restoration_time,24/05/2025 08:08,2025-05-24 08:08:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1434,normalize_date,restoration_time,20/05/2025 03:29,2025-05-20 03:29:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1446,normalize_date,restoration_time,04/06/2025 21:02,2025-06-04 21:02:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1461,normalize_date,restoration_time,23/08/2025 22:47,2025-08-23 22:47:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1465,normalize_date,restoration_time,18/08/2025 19:47,2025-08-18 19:47:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1467,normalize_date,restoration_time,06/08/2025 00:45,2025-08-06 00:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1468,normalize_date,restoration_time,22/08/2025 04:53,2025-08-22 04:53:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1470,normalize_date,restoration_time,07/09/2025 12:49,2025-09-07 12:49:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1471,normalize_date,restoration_time,17/09/2025 18:04,2025-09-17 18:04:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1474,normalize_date,restoration_time,18/11/2025 21:30,2025-11-18 21:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1488,normalize_date,restoration_time,22/02/2025 10:24,2025-02-22 10:24:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1504,normalize_date,restoration_time,03/05/2025 00:36,2025-05-03 00:36:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1524,normalize_date,restoration_time,29/07/2025 12:03,2025-07-29 12:03:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1527,normalize_date,restoration_time,01/07/2025 09:18,2025-07-01 09:18:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1550,normalize_date,restoration_time,18/09/2025 21:45,2025-09-18 21:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1556,normalize_date,restoration_time,26/10/2025 03:18,2025-10-26 03:18:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1563,normalize_date,restoration_time,07/11/2025 09:06,2025-11-07 09:06:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1566,normalize_date,restoration_time,21/12/2025 21:47,2025-12-21 21:47:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1568,normalize_date,restoration_time,26/12/2025 09:04,2025-12-26 09:04:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1573,normalize_date,restoration_time,02/12/2025 08:11,2025-12-02 08:11:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1583,normalize_date,restoration_time,05/03/2025 01:21,2025-03-05 01:21:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1585,normalize_date,restoration_time,15/03/2025 10:03,2025-03-15 10:03:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1605,normalize_date,restoration_time,30/07/2025 11:40,2025-07-30 11:40:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1610,normalize_date,restoration_time,19/07/2025 13:52,2025-07-19 13:52:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1619,normalize_date,restoration_time,03/08/2025 18:45,2025-08-03 18:45:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1633,normalize_date,restoration_time,18/12/2025 21:11,2025-12-18 21:11:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1649,normalize_date,restoration_time,28/06/2025 17:26,2025-06-28 17:26:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1659,normalize_date,restoration_time,23/09/2025 03:47,2025-09-23 03:47:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1671,normalize_date,restoration_time,23/11/2025 16:23,2025-11-23 16:23:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1674,normalize_date,restoration_time,03/11/2025 09:39,2025-11-03 09:39:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1702,normalize_date,restoration_time,05/05/2025 11:02,2025-05-05 11:02:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1723,normalize_date,restoration_time,03/12/2025 18:08,2025-12-03 18:08:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1729,normalize_date,restoration_time,23/01/2025 18:30,2025-01-23 18:30:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1749,normalize_date,restoration_time,15/05/2025 07:32,2025-05-15 07:32:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1752,normalize_date,restoration_time,06/05/2025 04:51,2025-05-06 04:51:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1759,normalize_date,restoration_time,10/06/2025 18:06,2025-06-10 18:06:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1785,normalize_date,restoration_time,18/07/2025 16:44,2025-07-18 16:44:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1796,normalize_date,restoration_time,25/09/2025 01:02,2025-09-25 01:02:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1806,normalize_date,restoration_time,25/12/2025 20:26,2025-12-25 20:26:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1811,normalize_date,restoration_time,19/01/2025 16:20,2025-01-19 16:20:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1812,normalize_date,restoration_time,23/01/2025 11:14,2025-01-23 11:14:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1857,normalize_date,restoration_time,16/08/2025 10:31,2025-08-16 10:31:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1862,normalize_date,restoration_time,25/09/2025 13:44,2025-09-25 13:44:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,1863,normalize_date,restoration_time,13/09/2025 21:12,2025-09-13 21:12:00,Explicit DD/MM/YYYY parser; slash dates not guessed as US dates
+outage_logs,6,normalize,reported_cause,Line fault ,Line fault,Case/whitespace normalization only
+outage_logs,66,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,122,normalize,reported_cause,storm,Storm,Case/whitespace normalization only
+outage_logs,140,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,156,normalize,reported_cause,Line fault ,Line fault,Case/whitespace normalization only
+outage_logs,165,normalize,reported_cause,PLANNED MAINTENANCE,Planned maintenance,Case/whitespace normalization only
+outage_logs,205,normalize,reported_cause,storm,Storm,Case/whitespace normalization only
+outage_logs,209,normalize,reported_cause,storm,Storm,Case/whitespace normalization only
+outage_logs,214,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,242,normalize,reported_cause,Planned maintenance ,Planned maintenance,Case/whitespace normalization only
+outage_logs,245,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,261,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,277,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,363,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,369,normalize,reported_cause,planned maintenance,Planned maintenance,Case/whitespace normalization only
+outage_logs,395,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,402,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,409,normalize,reported_cause,transformer fault,Transformer fault,Case/whitespace normalization only
+outage_logs,425,normalize,reported_cause,PLANNED MAINTENANCE,Planned maintenance,Case/whitespace normalization only
+outage_logs,433,normalize,reported_cause,STORM,Storm,Case/whitespace normalization only
+outage_logs,473,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,477,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,488,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,519,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,532,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,603,normalize,reported_cause,STORM,Storm,Case/whitespace normalization only
+outage_logs,648,normalize,reported_cause,Storm ,Storm,Case/whitespace normalization only
+outage_logs,665,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,683,normalize,reported_cause,STORM,Storm,Case/whitespace normalization only
+outage_logs,686,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,690,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,737,normalize,reported_cause,Cable damage ,Cable damage,Case/whitespace normalization only
+outage_logs,745,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,752,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,754,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,768,normalize,reported_cause,Storm ,Storm,Case/whitespace normalization only
+outage_logs,771,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,791,normalize,reported_cause,OVERLOAD,Overload,Case/whitespace normalization only
+outage_logs,801,normalize,reported_cause,overload,Overload,Case/whitespace normalization only
+outage_logs,816,normalize,reported_cause,Storm ,Storm,Case/whitespace normalization only
+outage_logs,847,normalize,reported_cause,STORM,Storm,Case/whitespace normalization only
+outage_logs,850,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,873,normalize,reported_cause,Storm ,Storm,Case/whitespace normalization only
+outage_logs,884,normalize,reported_cause,storm,Storm,Case/whitespace normalization only
+outage_logs,906,normalize,reported_cause,Storm ,Storm,Case/whitespace normalization only
+outage_logs,907,normalize,reported_cause,PLANNED MAINTENANCE,Planned maintenance,Case/whitespace normalization only
+outage_logs,928,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,942,normalize,reported_cause,Planned maintenance ,Planned maintenance,Case/whitespace normalization only
+outage_logs,955,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,986,normalize,reported_cause,PLANNED MAINTENANCE,Planned maintenance,Case/whitespace normalization only
+outage_logs,995,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,1015,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,1067,normalize,reported_cause,overload,Overload,Case/whitespace normalization only
+outage_logs,1073,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,1083,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,1084,normalize,reported_cause,CABLE DAMAGE,Cable damage,Case/whitespace normalization only
+outage_logs,1130,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,1155,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,1157,normalize,reported_cause,Overload ,Overload,Case/whitespace normalization only
+outage_logs,1174,normalize,reported_cause,CABLE DAMAGE,Cable damage,Case/whitespace normalization only
+outage_logs,1178,normalize,reported_cause,PLANNED MAINTENANCE,Planned maintenance,Case/whitespace normalization only
+outage_logs,1188,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,1229,normalize,reported_cause,Overload ,Overload,Case/whitespace normalization only
+outage_logs,1291,normalize,reported_cause,overload,Overload,Case/whitespace normalization only
+outage_logs,1338,normalize,reported_cause,Overload ,Overload,Case/whitespace normalization only
+outage_logs,1422,normalize,reported_cause,Planned maintenance ,Planned maintenance,Case/whitespace normalization only
+outage_logs,1424,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,1452,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,1462,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,1477,normalize,reported_cause,storm,Storm,Case/whitespace normalization only
+outage_logs,1490,normalize,reported_cause,CABLE DAMAGE,Cable damage,Case/whitespace normalization only
+outage_logs,1495,normalize,reported_cause,Cable damage ,Cable damage,Case/whitespace normalization only
+outage_logs,1498,normalize,reported_cause,Overload ,Overload,Case/whitespace normalization only
+outage_logs,1501,normalize,reported_cause,Cable damage ,Cable damage,Case/whitespace normalization only
+outage_logs,1513,normalize,reported_cause,Overload ,Overload,Case/whitespace normalization only
+outage_logs,1515,normalize,reported_cause,transformer fault,Transformer fault,Case/whitespace normalization only
+outage_logs,1526,normalize,reported_cause,Overload ,Overload,Case/whitespace normalization only
+outage_logs,1527,normalize,reported_cause,OVERLOAD,Overload,Case/whitespace normalization only
+outage_logs,1551,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,1552,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,1587,normalize,reported_cause,transformer fault,Transformer fault,Case/whitespace normalization only
+outage_logs,1632,normalize,reported_cause,TRANSFORMER FAULT,Transformer fault,Case/whitespace normalization only
+outage_logs,1650,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,1652,normalize,reported_cause,STORM,Storm,Case/whitespace normalization only
+outage_logs,1659,normalize,reported_cause,cable damage,Cable damage,Case/whitespace normalization only
+outage_logs,1667,normalize,reported_cause,Cable damage ,Cable damage,Case/whitespace normalization only
+outage_logs,1679,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,1729,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,1733,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,1748,normalize,reported_cause,PLANNED MAINTENANCE,Planned maintenance,Case/whitespace normalization only
+outage_logs,1768,normalize,reported_cause,LINE FAULT,Line fault,Case/whitespace normalization only
+outage_logs,1774,normalize,reported_cause,Planned maintenance ,Planned maintenance,Case/whitespace normalization only
+outage_logs,1778,normalize,reported_cause,planned maintenance,Planned maintenance,Case/whitespace normalization only
+outage_logs,1779,normalize,reported_cause,overload,Overload,Case/whitespace normalization only
+outage_logs,1794,normalize,reported_cause,overload,Overload,Case/whitespace normalization only
+outage_logs,1809,normalize,reported_cause,Line fault ,Line fault,Case/whitespace normalization only
+outage_logs,1830,normalize,reported_cause,OVERLOAD,Overload,Case/whitespace normalization only
+outage_logs,1831,normalize,reported_cause,Overload ,Overload,Case/whitespace normalization only
+outage_logs,1834,normalize,reported_cause,storm,Storm,Case/whitespace normalization only
+outage_logs,1875,normalize,reported_cause,line fault,Line fault,Case/whitespace normalization only
+outage_logs,1878,normalize,reported_cause,Transformer fault ,Transformer fault,Case/whitespace normalization only
+outage_logs,9,quarantine_duration,restoration_time,2025-03-18 10:55,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,26,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,133,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,275,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,329,quarantine_duration,restoration_time,2025-12-27 05:50,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,448,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,457,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,495,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,519,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,554,quarantine_duration,restoration_time,2025-05-24 09:00,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,559,quarantine_duration,restoration_time,2025-06-16 05:10,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,627,quarantine_duration,restoration_time,2025-06-24 21:55,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,671,quarantine_duration,restoration_time,2025-04-15 15:00,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,696,quarantine_duration,restoration_time,2025-02-01 06:05,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,878,quarantine_duration,restoration_time,2025-12-14 09:10,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,900,quarantine_duration,restoration_time,2025-07-03 12:40,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,936,quarantine_duration,restoration_time,2025-04-08 15:55,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,986,quarantine_duration,restoration_time,2025-08-03 09:50,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1038,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1108,quarantine_duration,restoration_time,2025-06-29 02:50,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1134,quarantine_duration,restoration_time,2025-01-08 18:35,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1193,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1220,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1269,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1309,quarantine_duration,restoration_time,2025-01-15 04:20,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1311,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1321,quarantine_duration,restoration_time,2025-03-31 20:45,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1332,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1348,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1351,quarantine_duration,restoration_time,2025-08-05 14:15,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1360,quarantine_duration,restoration_time,2025-12-23 04:10,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1367,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1374,quarantine_duration,restoration_time,2025-04-18 21:15,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1421,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1582,quarantine_duration,restoration_time,2025-02-28 12:45,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1593,quarantine_duration,restoration_time,2025-05-28 07:10,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1625,quarantine_duration,restoration_time,2025-09-09 20:10,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1697,quarantine_duration,restoration_time,2025-03-17 16:45,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1705,quarantine_duration,restoration_time,2025-06-10 11:00,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1779,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1814,quarantine_duration,restoration_time,2025-01-02 21:05,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1849,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1859,quarantine_duration,restoration_time,2025-09-29 21:10,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1860,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,1873,quarantine_duration,restoration_time,nan,duration unknown,Missing restoration or restoration before start; do not add 24h without evidence. Outage count retained; hours are observed lower bound
+outage_logs,37,retain_extreme,duration_hours,8.066666666666666,8.066666666666666,"Long positive outage retained as reliability warning, not erased as outlier"
+outage_logs,165,retain_extreme,duration_hours,10.333333333333334,10.333333333333334,"Long positive outage retained as reliability warning, not erased as outlier"
+outage_logs,269,retain_extreme,duration_hours,9.733333333333333,9.733333333333333,"Long positive outage retained as reliability warning, not erased as outlier"
+outage_logs,383,retain_extreme,duration_hours,14.0,14.0,"Long positive outage retained as reliability warning, not erased as outlier"
+outage_logs,971,retain_extreme,duration_hours,10.2,10.2,"Long positive outage retained as reliability warning, not erased as outlier"
+outage_logs,1034,retain_extreme,duration_hours,11.533333333333333,11.533333333333333,"Long positive outage retained as reliability warning, not erased as outlier"
+outage_logs,1171,retain_extreme,duration_hours,9.85,9.85,"Long positive outage retained as reliability warning, not erased as outlier"
+outage_logs,1855,retain_extreme,duration_hours,14.0,14.0,"Long positive outage retained as reliability warning, not erased as outlier"
+energy_records,22,memo_correct,supplied_kwh,291384.0,255600.00000000003,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,28,memo_correct,supplied_kwh,308253.0,270397.36842105264,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,30,memo_correct,supplied_kwh,214192.0,187887.71929824562,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,72,memo_correct,supplied_kwh,180131.0,158009.64912280702,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,76,memo_correct,supplied_kwh,330751.0,290132.4561403509,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,79,memo_correct,supplied_kwh,265338.0,232752.6315789474,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,80,memo_correct,supplied_kwh,297001.0,260527.19298245615,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,94,memo_correct,supplied_kwh,112857.0,98997.36842105264,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,98,memo_correct,supplied_kwh,395021.0,346509.649122807,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,119,memo_correct,supplied_kwh,392410.0,344219.29824561405,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,120,memo_correct,supplied_kwh,235526.0,206601.75438596492,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,126,memo_correct,supplied_kwh,82806.0,72636.84210526316,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,143,memo_correct,supplied_kwh,195251.0,171272.80701754388,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,156,memo_correct,supplied_kwh,92381.0,81035.9649122807,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,170,memo_correct,supplied_kwh,167266.0,146724.5614035088,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,172,memo_correct,supplied_kwh,328237.0,287927.1929824562,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,190,memo_correct,supplied_kwh,269477.0,236383.33333333334,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,194,memo_correct,supplied_kwh,234069.0,205323.68421052632,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,214,memo_correct,supplied_kwh,291667.0,255848.2456140351,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,217,memo_correct,supplied_kwh,324042.0,284247.36842105264,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,248,memo_correct,supplied_kwh,228818.0,200717.54385964913,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,250,memo_correct,supplied_kwh,282179.0,247525.43859649124,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,256,memo_correct,supplied_kwh,307485.0,269723.68421052635,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,280,memo_correct,supplied_kwh,227195.0,199293.85964912284,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,298,memo_correct,supplied_kwh,242531.0,212746.4912280702,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,301,memo_correct,supplied_kwh,233858.0,205138.5964912281,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,304,memo_correct,supplied_kwh,291634.0,255819.29824561405,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,306,memo_correct,supplied_kwh,268841.0,235825.43859649124,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,308,memo_correct,supplied_kwh,393585.0,345250.00000000006,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,324,memo_correct,supplied_kwh,384693.0,337450.0,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,333,memo_correct,supplied_kwh,237748.0,208550.87719298247,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,361,memo_correct,supplied_kwh,84819.0,74402.63157894737,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,374,memo_correct,supplied_kwh,353922.0,310457.89473684214,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,404,memo_correct,supplied_kwh,235591.0,206658.77192982458,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,415,memo_correct,supplied_kwh,310771.0,272606.1403508772,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,416,memo_correct,supplied_kwh,301384.0,264371.9298245614,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,418,memo_correct,supplied_kwh,293744.0,257670.17543859652,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,419,memo_correct,supplied_kwh,314952.0,276273.68421052635,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,462,memo_correct,supplied_kwh,314545.0,275916.6666666667,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged
+energy_records,486,memo_correct,supplied_kwh,150654.0,132152.6315789474,Emergency Board Memo: Rural Sept–Dec 2025 recorded = actual × 1.14; divide supplied kWh by 1.14 only. Billed/payment/load/outage unchanged

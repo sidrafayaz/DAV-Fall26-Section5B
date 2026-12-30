@@ -1,0 +1,122 @@
+{
+  "tables": {
+    "dim_feeder": {
+      "grain": "One feeder",
+      "key": [
+        "feeder_id"
+      ]
+    },
+    "dim_month": {
+      "grain": "One calendar month",
+      "key": [
+        "month"
+      ]
+    },
+    "dim_tariff": {
+      "grain": "One canonical tariff",
+      "key": [
+        "tariff_category"
+      ]
+    },
+    "fact_energy_month": {
+      "grain": "One feeder and month",
+      "key": [
+        "feeder_id",
+        "month"
+      ]
+    },
+    "fact_billing_tariff_month": {
+      "grain": "One feeder/month/tariff",
+      "key": [
+        "feeder_id",
+        "month",
+        "tariff_category"
+      ]
+    },
+    "fact_outage": {
+      "grain": "One unique outage ID, valid or unknown duration",
+      "key": [
+        "outage_id"
+      ]
+    },
+    "fact_feeder_month": {
+      "grain": "One feeder/month; joined aggregates, no payment-item multiplication",
+      "key": [
+        "feeder_id",
+        "month"
+      ]
+    },
+    "field_notes": {
+      "grain": "One dated source field note",
+      "key": [
+        "source_row"
+      ]
+    }
+  },
+  "relationships": [
+    {
+      "from": "dim_feeder.feeder_id",
+      "to": "fact_energy_month.feeder_id",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_feeder.feeder_id",
+      "to": "fact_billing_tariff_month.feeder_id",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_feeder.feeder_id",
+      "to": "fact_outage.feeder_id",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_feeder.feeder_id",
+      "to": "fact_feeder_month.feeder_id",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_feeder.feeder_id",
+      "to": "field_notes.feeder_id",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_month.month",
+      "to": "fact_energy_month.month",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_month.month",
+      "to": "fact_billing_tariff_month.month",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_month.month",
+      "to": "fact_feeder_month.month",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    },
+    {
+      "from": "dim_tariff.tariff_category",
+      "to": "fact_billing_tariff_month.tariff_category",
+      "cardinality": "one-to-many",
+      "filter": "single"
+    }
+  ],
+  "measures": {
+    "loss_pct": "100*SUM(unbilled_kwh)/SUM(supplied_kwh) only where valid_balance; weighted ratio, not mean percentages",
+    "collection_pct": "100*SUM(amount_paid_rs)/SUM(matched_billed_rs), matched nonmissing paid rows only",
+    "loading_pct": "100*peak_load_kw/(capacity_kva*0.9); month maximum, annual uses max",
+    "outage_hours": "Union of known positive outage intervals per feeder/month, clipped to calendar month",
+    "overload_outage_hours": "Union(all cause intervals)-Union(non-overload intervals): exclusive reducible hours",
+    "loss_change_pp": "Q4 weighted loss percent minus Q1 weighted loss percent",
+    "priority_score": "100*(.30*loss percentile+.25*noncollection percentile+.30*outage percentile+.15*loading percentile)"
+  },
+  "warning": "Never sum fact_energy_month after joining raw tariff billing or outage rows; aggregate to feeder/month first. Never call feeder-hours SAIDI without affected-customer data."
+}
