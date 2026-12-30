@@ -1,0 +1,8 @@
+change,feeder_id,feeder_name,region,options,reason,before_options,after_options
+left,F05,City Park Feeder,Central,['community'],Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help.,,
+left,F21,Hillview Feeder,Suburban,['community'],Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help.,,
+left,F23,Greenfield Feeder,Suburban,['community'],Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help.,,
+left,F31,Canal Feeder,Rural,['community'],Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help.,,
+left,F32,Windmill Feeder,Rural,['community'],Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help.,,
+left,F38,Barrage Feeder,Rural,['community'],Removed by the Rs 30m budget cut under the stated objective; no claim that the feeder no longer needs help.,,
+option_changed,F39,Stonebridge Feeder,Rural,,"Still funded, with a different bundle to fit the smaller budget and revised relative priorities.",['transformer'],['community']

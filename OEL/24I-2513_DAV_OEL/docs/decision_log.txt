@@ -1,0 +1,29 @@
+CITYLIGHT DECISION LOG — 24I-2513
+
+Dataset: supplied synthetic CityLight records, calendar year2025. This log is regenerated from the same dashboard as the PDFs.
+
+D0 Emergency memo: budget100m becomes70m; every region must receive an improvement; divide Rural supplied kWh September-December2025 by1.14 only. Retain original evidence and compare original/revised decisions.
+
+D1 Preserve raw evidence and record before/after values, source row and reason for every change. Never fill missing payments or outage durations with zero.
+
+D2 Use register IDs and documented aliases; convert units to kWh/kW/kVA. Matched coherent coverage controls ratios. Do not invent meter replacements or timestamp repairs.
+
+D3 Union overlapping outage intervals; only exclusive overload time can be reduced by a modeled transformer intervention. Customer exposure assumes full feeder interruption, not observed SAIDI.
+
+D4 Use feeder-level rank correlations and resampling; association does not identify intervention effects or justify accusations.
+
+D5 Choose balanced stakeholder weights50/40/10 and require representation of all regions. This is a disclosed governance judgment, not an objective definition of fairness.
+
+D6 Optimize feasible feeder bundles under the revised Rs70m budget; prohibit smart plus community on one feeder. Benefits retain distinct cash/kWh/service units and low/base/high ranges.
+
+D7 Select 12 feeders, cost Rs70m. Base modeled gross cash Rs 61.43m and feeder-hours 48.27. No cabling means no modeled energy-loss reduction.
+
+D8 Reject cash-first as the sole answer because it has no modeled reliability gain. Reject reliability-first as the sole answer because of its cash shortfall; all revised strategies meet the four-region condition.
+
+D8a No entrants; deferred feeders: City Park, Hillview, Greenfield, Canal, Windmill, Barrage. Stonebridge changes transformer to community recovery. Explain lost funding and give a review date; the meter correction is not an observed service gain.
+
+D9 The warning-month cabling sensitivity leaves the selection unchanged; this does not establish robustness to payment, outage, efficacy or value-weight changes.
+
+D10 Procurement should follow verification of payment gaps and transformer diagnoses. New source evidence triggers the same pipeline and explicit comparison with the saved plan.
+
+D11 Data cannot decompose unbilled energy into technical, meter, timing and unauthorized-use causes. Public wording preserves this limitation.

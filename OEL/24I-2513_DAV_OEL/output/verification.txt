@@ -1,0 +1,34 @@
+PASS: 40 feeder identities, 480 months, weighted regional ratios, all portfolio costs/exclusions/benefit closures, scenario monotonicity, event audit, feeder-level tests, relational BI measures, and executed notebook outputs.
+
+test_alias_and_spelling_canonicalization (test_pipeline.CleaningTests.test_alias_and_spelling_canonicalization) ... ok
+test_slash_dates_are_day_first (test_pipeline.CleaningTests.test_slash_dates_are_day_first) ... ok
+test_union_counts_overlap_once (test_pipeline.CleaningTests.test_union_counts_overlap_once) ... ok
+test_unknown_denominators_are_not_zero (test_pipeline.CleaningTests.test_unknown_denominators_are_not_zero) ... ok
+test_all_portfolios_feasible (test_pipeline.OutputTests.test_all_portfolios_feasible) ... ok
+test_energy_coherence_and_warning_retention (test_pipeline.OutputTests.test_energy_coherence_and_warning_retention) ... ok
+test_json_has_no_nan (test_pipeline.OutputTests.test_json_has_no_nan) ... ok
+test_memo_budget_and_meter_scope (test_pipeline.OutputTests.test_memo_budget_and_meter_scope) ... ok
+test_memo_correction_cannot_be_applied_twice (test_pipeline.OutputTests.test_memo_correction_cannot_be_applied_twice) ... ok
+test_no_benefit_double_count_or_negative_forecast (test_pipeline.OutputTests.test_no_benefit_double_count_or_negative_forecast) ... ok
+test_population_and_month_grain (test_pipeline.OutputTests.test_population_and_month_grain) ... ok
+test_reconciliation (test_pipeline.OutputTests.test_reconciliation) ... ok
+test_stats_unit_is_feeder (test_pipeline.OutputTests.test_stats_unit_is_feeder) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.043s
+
+OK
+
+0 errors, 0 warnings, 0 informations
+
+24I-2513_DAV_OEL_Report.pdf: 10 pages, rendered and visually inspected.
+24I-2513_Board_Recommendation.pdf: 1 pages, rendered and visually inspected.
+workflow.pdf: 1 pages, rendered and visually inspected.
+
+Browser acceptance after emergency memo:
+Active budget70; all4regions in every strategy; all40feeders rendered.
+All3strategies at low/base/high match exported energy, cash and outage benefits.
+Balanced fundedcount12; comparison shows40correctedrows and Rural27.85->24.63%.
+No horizontal page overflow; memo reviewed at1440x1000 and390x844.
+Original100m values appear only in explicitlyhistorical comparison.
+Previous keyboarddrawer/sorting/null-gap checks preserved; nativeMarkdowncaptions require no runtime helper.

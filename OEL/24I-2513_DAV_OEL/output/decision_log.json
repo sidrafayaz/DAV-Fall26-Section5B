@@ -1,0 +1,38 @@
+[
+  {
+    "decision": "Emergency memo",
+    "choice": "Correct Rural Sep-Dec supplied energy by division by 1.14; rerun every measure;70m cap and four-region condition for all strategies",
+    "alternative": "Multiply by0.86 or silently update plan without correcting data",
+    "reason": "Recorded=actual\u00d71.14 per confirmed engineering finding; versioned original and revised decisions preserved"
+  },
+  {
+    "decision": "Identity",
+    "choice": "Register feeder_id plus documented July aliases",
+    "alternative": "Fuzzy matching without register",
+    "reason": "Deterministic reversible mapping; no accidental feeder merge"
+  },
+  {
+    "decision": "Unknown readings",
+    "choice": "Null and matched-denominator measures",
+    "alternative": "Mean imputation or missing=zero",
+    "reason": "Avoid invented energy/nonpayment and disclose coverage"
+  },
+  {
+    "decision": "Outage duration",
+    "choice": "Explicit dates, union intervals, quarantine invalid durations",
+    "alternative": "Sum logs or add 24h to negative intervals",
+    "reason": "Avoid overlap double counting and unsupported repairs"
+  },
+  {
+    "decision": "Capital allocation",
+    "choice": "Exact DP balanced mix with four-region representation",
+    "alternative": "Cash-first and reliability-first portfolios",
+    "reason": "Disclose tradeoff and welfare weights; no causal claim"
+  },
+  {
+    "decision": "Unverified warnings",
+    "choice": "Retain with flag and conservative sensitivity",
+    "alternative": "Drop every outlier",
+    "reason": "Do not erase genuine operational warnings"
+  }
+]

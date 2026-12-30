@@ -1,0 +1,7 @@
+metric,label,before,after,unit
+company_loss_pct,Company observed unbilled energy,18.520778227605547,17.730701583646834,percent
+rural_loss_pct,Rural observed unbilled energy,27.845235689582115,24.630564491986206,percent
+company_supplied_kwh,Company coherent-month supplied energy,133848760.0,132563337.84210527,kWh
+budget_m,Investment budget,100.0,70.0,Rs million
+base_cash_rs,Modeled base cash equivalent,73641730.05,61429903.15,Rs
+base_outage_hours,Modeled base known interruption hours avoided,67.46666666666667,48.27125,feeder hours

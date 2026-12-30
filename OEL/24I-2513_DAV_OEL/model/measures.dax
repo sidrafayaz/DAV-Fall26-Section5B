@@ -1,0 +1,44 @@
+-- Optional Power BI measures. Import the audited CSVs, not the raw files.
+-- Connect dim_feeder[feeder_id] 1:* to each fact; single-direction filtering.
+-- fact_feeder_month is the safe preaggregated reporting grain: feeder x month.
+-- Never directly join the tariff fact to the energy fact and then sum energy.
+
+Matched supplied kWh =
+CALCULATE(SUM(fact_feeder_month[supplied_kwh]), fact_feeder_month[valid_balance] = TRUE())
+
+Matched billed kWh =
+CALCULATE(SUM(fact_feeder_month[billed_kwh]), fact_feeder_month[valid_balance] = TRUE())
+
+Unbilled kWh = SUM(fact_feeder_month[unbilled_kwh])
+
+Unbilled energy rate = DIVIDE([Unbilled kWh], [Matched supplied kWh])
+
+Observed collections Rs = SUM(fact_feeder_month[amount_paid_rs])
+
+Matched issued Rs = SUM(fact_feeder_month[matched_billed_rs])
+
+Collection rate = DIVIDE([Observed collections Rs], [Matched issued Rs])
+
+Observed payment gap Rs = SUM(fact_feeder_month[unpaid_rs])
+
+Known outage hours = SUM(fact_feeder_month[outage_hours])
+
+Unknown duration events = SUM(fact_feeder_month[unknown_duration_count])
+
+Consumer count = SUM(dim_feeder[consumer_count])
+
+Peak loading rate = DIVIDE(MAX(fact_feeder_month[loading_pct]), 100)
+
+-- Exposure proxy assumes every consumer on a feeder experiences its interruption.
+-- This is not measured customer SAIDI. Unknown outage durations remain excluded.
+Consumer outage exposure hours =
+SUMX(fact_feeder_month,
+ fact_feeder_month[outage_hours] * RELATED(dim_feeder[consumer_count]))
+
+Consumer weighted outage hours =
+DIVIDE([Consumer outage exposure hours], [Consumer count])
+
+Payment row coverage =
+DIVIDE(SUM(fact_feeder_month[known_payment_rows]), SUM(fact_feeder_month[payment_rows]))
+
+-- Format rates as Percentage in Power BI (do not multiply by 100 again).
